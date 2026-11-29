@@ -1,13 +1,11 @@
 {
   "allDatePagesRetrieved": true,
   "candidateGameIds": 296,
-  "checkedAtUtc": "2026-11-29T07:53:15+00:00",
+  "checkedAtUtc": "2026-11-29T20:50:00+00:00",
   "completedGamesStored": 286,
   "failedGameIds": {
-    "0022600302": "HTTPError: HTTP Error 403: Forbidden",
     "0022600303": "HTTPError: HTTP Error 403: Forbidden",
     "0022600304": "HTTPError: HTTP Error 403: Forbidden",
-    "0022600305": "HTTPError: HTTP Error 403: Forbidden",
     "0022600306": "HTTPError: HTTP Error 403: Forbidden",
     "0022600307": "HTTPError: HTTP Error 403: Forbidden",
     "0022600308": "HTTPError: HTTP Error 403: Forbidden",
@@ -15,8 +13,11 @@
     "0022600310": "HTTPError: HTTP Error 403: Forbidden",
     "0022600311": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "newGamesStored": 5,
-  "notFinalGameIds": [],
+  "newGamesStored": 0,
+  "notFinalGameIds": [
+    "0022600302",
+    "0022600305"
+  ],
   "officialDayPages": {
     "2026-10-20": {
       "candidateIds": 11,
