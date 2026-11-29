@@ -4495,9 +4495,89 @@
       },
       "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022600074.json",
       "timeUTC": "2026-11-28T02:30:00Z"
+    },
+    {
+      "away": {
+        "score": 116,
+        "team": "ORL",
+        "teamId": "1610612753"
+      },
+      "date": "2026-11-28",
+      "gameId": "0022600297",
+      "home": {
+        "score": 91,
+        "team": "WAS",
+        "teamId": "1610612764"
+      },
+      "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022600297.json",
+      "timeUTC": "2026-11-28T22:00:00Z"
+    },
+    {
+      "away": {
+        "score": 118,
+        "team": "BKN",
+        "teamId": "1610612751"
+      },
+      "date": "2026-11-28",
+      "gameId": "0022600298",
+      "home": {
+        "score": 116,
+        "team": "CHA",
+        "teamId": "1610612766"
+      },
+      "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022600298.json",
+      "timeUTC": "2026-11-28T23:00:00Z"
+    },
+    {
+      "away": {
+        "score": 107,
+        "team": "IND",
+        "teamId": "1610612754"
+      },
+      "date": "2026-11-28",
+      "gameId": "0022600299",
+      "home": {
+        "score": 108,
+        "team": "CHI",
+        "teamId": "1610612741"
+      },
+      "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022600299.json",
+      "timeUTC": "2026-11-29T01:00:00Z"
+    },
+    {
+      "away": {
+        "score": 111,
+        "team": "OKC",
+        "teamId": "1610612760"
+      },
+      "date": "2026-11-28",
+      "gameId": "0022600300",
+      "home": {
+        "score": 119,
+        "team": "MIL",
+        "teamId": "1610612749"
+      },
+      "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022600300.json",
+      "timeUTC": "2026-11-29T01:00:00Z"
+    },
+    {
+      "away": {
+        "score": 93,
+        "team": "PHI",
+        "teamId": "1610612755"
+      },
+      "date": "2026-11-28",
+      "gameId": "0022600301",
+      "home": {
+        "score": 131,
+        "team": "HOU",
+        "teamId": "1610612745"
+      },
+      "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022600301.json",
+      "timeUTC": "2026-11-29T01:30:00Z"
     }
   ],
-  "generatedAtUtc": "2026-11-28T20:30:38+00:00",
+  "generatedAtUtc": "2026-11-29T07:53:15+00:00",
   "schema": 1,
   "scope": "verified final regular season NBA boxscores",
   "season": "2026-27",
