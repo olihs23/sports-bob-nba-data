@@ -26,7 +26,7 @@
       },
       "team": "Atlanta Hawks",
       "teamId": "1610612737",
-      "verifiedAtUtc": "2026-12-03T08:05:53+00:00"
+      "verifiedAtUtc": "2026-12-04T08:06:58+00:00"
     },
     "BKN": {
       "abbreviation": "BKN",
@@ -48,13 +48,13 @@
           "value": 110.5
         },
         "reboundsPerGame": {
-          "nbaRank": 29,
+          "nbaRank": 30,
           "value": 40.6
         }
       },
       "team": "Brooklyn Nets",
       "teamId": "1610612751",
-      "verifiedAtUtc": "2026-12-03T08:05:53+00:00"
+      "verifiedAtUtc": "2026-12-04T08:06:58+00:00"
     },
     "BOS": {
       "abbreviation": "BOS",
@@ -76,13 +76,13 @@
           "value": 111.0
         },
         "reboundsPerGame": {
-          "nbaRank": 12,
+          "nbaRank": 11,
           "value": 44.6
         }
       },
       "team": "Boston Celtics",
       "teamId": "1610612738",
-      "verifiedAtUtc": "2026-12-03T08:05:53+00:00"
+      "verifiedAtUtc": "2026-12-04T08:06:58+00:00"
     },
     "CHA": {
       "abbreviation": "CHA",
@@ -110,7 +110,7 @@
       },
       "team": "Charlotte Hornets",
       "teamId": "1610612766",
-      "verifiedAtUtc": "2026-12-03T08:05:53+00:00"
+      "verifiedAtUtc": "2026-12-04T08:06:58+00:00"
     },
     "CHI": {
       "abbreviation": "CHI",
@@ -120,25 +120,25 @@
       "sourceType": "official NBA.com team profile",
       "stats": {
         "assistsPerGame": {
-          "nbaRank": 4,
-          "value": 28.6
+          "nbaRank": 5,
+          "value": 28.3
         },
         "pointsAllowedPerGame": {
           "nbaRank": 30,
-          "value": 121.5
+          "value": 121.2
         },
         "pointsPerGame": {
-          "nbaRank": 7,
-          "value": 116.3
+          "nbaRank": 9,
+          "value": 115.7
         },
         "reboundsPerGame": {
-          "nbaRank": 18,
-          "value": 42.8
+          "nbaRank": 17,
+          "value": 43.1
         }
       },
       "team": "Chicago Bulls",
       "teamId": "1610612741",
-      "verifiedAtUtc": "2026-12-03T08:05:53+00:00"
+      "verifiedAtUtc": "2026-12-04T08:06:58+00:00"
     },
     "CLE": {
       "abbreviation": "CLE",
@@ -148,25 +148,25 @@
       "sourceType": "official NBA.com team profile",
       "stats": {
         "assistsPerGame": {
-          "nbaRank": 15,
-          "value": 26.6
+          "nbaRank": 17,
+          "value": 26.5
         },
         "pointsAllowedPerGame": {
-          "nbaRank": 25,
-          "value": 117.7
+          "nbaRank": 24,
+          "value": 117.0
         },
         "pointsPerGame": {
           "nbaRank": 5,
-          "value": 117.0
+          "value": 116.9
         },
         "reboundsPerGame": {
-          "nbaRank": 13,
-          "value": 44.4
+          "nbaRank": 12,
+          "value": 44.5
         }
       },
       "team": "Cleveland Cavaliers",
       "teamId": "1610612739",
-      "verifiedAtUtc": "2026-12-03T08:05:53+00:00"
+      "verifiedAtUtc": "2026-12-04T08:06:58+00:00"
     },
     "DAL": {
       "abbreviation": "DAL",
@@ -176,7 +176,7 @@
       "sourceType": "official NBA.com team profile",
       "stats": {
         "assistsPerGame": {
-          "nbaRank": 17,
+          "nbaRank": 16,
           "value": 26.6
         },
         "pointsAllowedPerGame": {
@@ -188,13 +188,13 @@
           "value": 111.5
         },
         "reboundsPerGame": {
-          "nbaRank": 17,
+          "nbaRank": 18,
           "value": 42.9
         }
       },
       "team": "Dallas Mavericks",
       "teamId": "1610612742",
-      "verifiedAtUtc": "2026-12-03T08:05:53+00:00"
+      "verifiedAtUtc": "2026-12-04T08:06:58+00:00"
     },
     "DEN": {
       "abbreviation": "DEN",
@@ -208,7 +208,7 @@
           "value": 27.0
         },
         "pointsAllowedPerGame": {
-          "nbaRank": 22,
+          "nbaRank": 21,
           "value": 115.2
         },
         "pointsPerGame": {
@@ -222,7 +222,7 @@
       },
       "team": "Denver Nuggets",
       "teamId": "1610612743",
-      "verifiedAtUtc": "2026-12-03T08:05:53+00:00"
+      "verifiedAtUtc": "2026-12-04T08:06:58+00:00"
     },
     "DET": {
       "abbreviation": "DET",
@@ -250,7 +250,7 @@
       },
       "team": "Detroit Pistons",
       "teamId": "1610612765",
-      "verifiedAtUtc": "2026-12-03T08:05:53+00:00"
+      "verifiedAtUtc": "2026-12-04T08:06:58+00:00"
     },
     "GSW": {
       "abbreviation": "GSW",
@@ -278,7 +278,7 @@
       },
       "team": "Golden State Warriors",
       "teamId": "1610612744",
-      "verifiedAtUtc": "2026-12-03T08:05:53+00:00"
+      "verifiedAtUtc": "2026-12-04T08:06:58+00:00"
     },
     "HOU": {
       "abbreviation": "HOU",
@@ -300,13 +300,13 @@
           "value": 118.3
         },
         "reboundsPerGame": {
-          "nbaRank": 11,
+          "nbaRank": 10,
           "value": 44.7
         }
       },
       "team": "Houston Rockets",
       "teamId": "1610612745",
-      "verifiedAtUtc": "2026-12-03T08:05:53+00:00"
+      "verifiedAtUtc": "2026-12-04T08:06:58+00:00"
     },
     "IND": {
       "abbreviation": "IND",
@@ -320,7 +320,7 @@
           "value": 27.6
         },
         "pointsAllowedPerGame": {
-          "nbaRank": 20,
+          "nbaRank": 19,
           "value": 114.9
         },
         "pointsPerGame": {
@@ -328,13 +328,13 @@
           "value": 112.2
         },
         "reboundsPerGame": {
-          "nbaRank": 21,
+          "nbaRank": 22,
           "value": 42.6
         }
       },
       "team": "Indiana Pacers",
       "teamId": "1610612754",
-      "verifiedAtUtc": "2026-12-03T08:05:53+00:00"
+      "verifiedAtUtc": "2026-12-04T08:06:58+00:00"
     },
     "LAC": {
       "abbreviation": "LAC",
@@ -345,24 +345,24 @@
       "stats": {
         "assistsPerGame": {
           "nbaRank": 19,
-          "value": 26.3
+          "value": 26.4
         },
         "pointsAllowedPerGame": {
-          "nbaRank": 21,
-          "value": 115.0
+          "nbaRank": 22,
+          "value": 115.4
         },
         "pointsPerGame": {
-          "nbaRank": 26,
-          "value": 109.0
+          "nbaRank": 25,
+          "value": 109.6
         },
         "reboundsPerGame": {
-          "nbaRank": 30,
-          "value": 40.3
+          "nbaRank": 28,
+          "value": 40.7
         }
       },
       "team": "LA Clippers",
       "teamId": "1610612746",
-      "verifiedAtUtc": "2026-12-03T08:05:53+00:00"
+      "verifiedAtUtc": "2026-12-04T08:06:58+00:00"
     },
     "LAL": {
       "abbreviation": "LAL",
@@ -390,7 +390,7 @@
       },
       "team": "Los Angeles Lakers",
       "teamId": "1610612747",
-      "verifiedAtUtc": "2026-12-03T08:05:53+00:00"
+      "verifiedAtUtc": "2026-12-04T08:06:58+00:00"
     },
     "MEM": {
       "abbreviation": "MEM",
@@ -418,7 +418,7 @@
       },
       "team": "Memphis Grizzlies",
       "teamId": "1610612763",
-      "verifiedAtUtc": "2026-12-03T08:05:53+00:00"
+      "verifiedAtUtc": "2026-12-04T08:06:58+00:00"
     },
     "MIA": {
       "abbreviation": "MIA",
@@ -429,24 +429,24 @@
       "stats": {
         "assistsPerGame": {
           "nbaRank": 2,
-          "value": 28.9
+          "value": 29.1
         },
         "pointsAllowedPerGame": {
-          "nbaRank": 24,
-          "value": 117.3
+          "nbaRank": 25,
+          "value": 117.5
         },
         "pointsPerGame": {
           "nbaRank": 1,
-          "value": 118.6
+          "value": 118.9
         },
         "reboundsPerGame": {
           "nbaRank": 20,
-          "value": 42.6
+          "value": 42.7
         }
       },
       "team": "Miami Heat",
       "teamId": "1610612748",
-      "verifiedAtUtc": "2026-12-03T08:05:53+00:00"
+      "verifiedAtUtc": "2026-12-04T08:06:58+00:00"
     },
     "MIL": {
       "abbreviation": "MIL",
@@ -456,7 +456,7 @@
       "sourceType": "official NBA.com team profile",
       "stats": {
         "assistsPerGame": {
-          "nbaRank": 22,
+          "nbaRank": 20,
           "value": 25.6
         },
         "pointsAllowedPerGame": {
@@ -474,7 +474,7 @@
       },
       "team": "Milwaukee Bucks",
       "teamId": "1610612749",
-      "verifiedAtUtc": "2026-12-03T08:05:53+00:00"
+      "verifiedAtUtc": "2026-12-04T08:06:58+00:00"
     },
     "MIN": {
       "abbreviation": "MIN",
@@ -485,24 +485,24 @@
       "stats": {
         "assistsPerGame": {
           "nbaRank": 20,
-          "value": 25.7
+          "value": 25.6
         },
         "pointsAllowedPerGame": {
-          "nbaRank": 3,
-          "value": 105.7
+          "nbaRank": 4,
+          "value": 106.4
         },
         "pointsPerGame": {
-          "nbaRank": 9,
-          "value": 115.7
+          "nbaRank": 7,
+          "value": 116.1
         },
         "reboundsPerGame": {
           "nbaRank": 2,
-          "value": 47.2
+          "value": 47.1
         }
       },
       "team": "Minnesota Timberwolves",
       "teamId": "1610612750",
-      "verifiedAtUtc": "2026-12-03T08:05:53+00:00"
+      "verifiedAtUtc": "2026-12-04T08:06:58+00:00"
     },
     "NOP": {
       "abbreviation": "NOP",
@@ -530,7 +530,7 @@
       },
       "team": "New Orleans Pelicans",
       "teamId": "1610612740",
-      "verifiedAtUtc": "2026-12-03T08:05:53+00:00"
+      "verifiedAtUtc": "2026-12-04T08:06:58+00:00"
     },
     "NYK": {
       "abbreviation": "NYK",
@@ -544,11 +544,11 @@
           "value": 27.3
         },
         "pointsAllowedPerGame": {
-          "nbaRank": 4,
+          "nbaRank": 3,
           "value": 106.1
         },
         "pointsPerGame": {
-          "nbaRank": 24,
+          "nbaRank": 26,
           "value": 109.4
         },
         "reboundsPerGame": {
@@ -558,7 +558,7 @@
       },
       "team": "New York Knicks",
       "teamId": "1610612752",
-      "verifiedAtUtc": "2026-12-03T08:05:53+00:00"
+      "verifiedAtUtc": "2026-12-04T08:06:58+00:00"
     },
     "OKC": {
       "abbreviation": "OKC",
@@ -586,7 +586,7 @@
       },
       "team": "Oklahoma City Thunder",
       "teamId": "1610612760",
-      "verifiedAtUtc": "2026-12-03T08:05:53+00:00"
+      "verifiedAtUtc": "2026-12-04T08:06:58+00:00"
     },
     "ORL": {
       "abbreviation": "ORL",
@@ -614,7 +614,7 @@
       },
       "team": "Orlando Magic",
       "teamId": "1610612753",
-      "verifiedAtUtc": "2026-12-03T08:05:53+00:00"
+      "verifiedAtUtc": "2026-12-04T08:06:58+00:00"
     },
     "PHI": {
       "abbreviation": "PHI",
@@ -642,7 +642,7 @@
       },
       "team": "Philadelphia 76ers",
       "teamId": "1610612755",
-      "verifiedAtUtc": "2026-12-03T08:05:53+00:00"
+      "verifiedAtUtc": "2026-12-04T08:06:58+00:00"
     },
     "PHX": {
       "abbreviation": "PHX",
@@ -670,7 +670,7 @@
       },
       "team": "Phoenix Suns",
       "teamId": "1610612756",
-      "verifiedAtUtc": "2026-12-03T08:05:53+00:00"
+      "verifiedAtUtc": "2026-12-04T08:06:58+00:00"
     },
     "POR": {
       "abbreviation": "POR",
@@ -681,24 +681,24 @@
       "stats": {
         "assistsPerGame": {
           "nbaRank": 24,
-          "value": 25.0
+          "value": 25.1
         },
         "pointsAllowedPerGame": {
           "nbaRank": 8,
-          "value": 109.7
+          "value": 109.6
         },
         "pointsPerGame": {
           "nbaRank": 8,
-          "value": 115.9
+          "value": 116.0
         },
         "reboundsPerGame": {
           "nbaRank": 3,
-          "value": 46.2
+          "value": 46.5
         }
       },
       "team": "Portland Trail Blazers",
       "teamId": "1610612757",
-      "verifiedAtUtc": "2026-12-03T08:05:53+00:00"
+      "verifiedAtUtc": "2026-12-04T08:06:58+00:00"
     },
     "SAC": {
       "abbreviation": "SAC",
@@ -726,7 +726,7 @@
       },
       "team": "Sacramento Kings",
       "teamId": "1610612758",
-      "verifiedAtUtc": "2026-12-03T08:05:53+00:00"
+      "verifiedAtUtc": "2026-12-04T08:06:58+00:00"
     },
     "SAS": {
       "abbreviation": "SAS",
@@ -736,7 +736,7 @@
       "sourceType": "official NBA.com team profile",
       "stats": {
         "assistsPerGame": {
-          "nbaRank": 5,
+          "nbaRank": 4,
           "value": 28.3
         },
         "pointsAllowedPerGame": {
@@ -754,7 +754,7 @@
       },
       "team": "San Antonio Spurs",
       "teamId": "1610612759",
-      "verifiedAtUtc": "2026-12-03T08:05:53+00:00"
+      "verifiedAtUtc": "2026-12-04T08:06:58+00:00"
     },
     "TOR": {
       "abbreviation": "TOR",
@@ -782,7 +782,7 @@
       },
       "team": "Toronto Raptors",
       "teamId": "1610612761",
-      "verifiedAtUtc": "2026-12-03T08:05:53+00:00"
+      "verifiedAtUtc": "2026-12-04T08:06:58+00:00"
     },
     "UTA": {
       "abbreviation": "UTA",
@@ -792,25 +792,25 @@
       "sourceType": "official NBA.com team profile",
       "stats": {
         "assistsPerGame": {
-          "nbaRank": 21,
-          "value": 25.6
+          "nbaRank": 22,
+          "value": 25.4
         },
         "pointsAllowedPerGame": {
-          "nbaRank": 19,
-          "value": 114.9
+          "nbaRank": 20,
+          "value": 115.0
         },
         "pointsPerGame": {
           "nbaRank": 27,
           "value": 108.3
         },
         "reboundsPerGame": {
-          "nbaRank": 10,
-          "value": 44.8
+          "nbaRank": 13,
+          "value": 44.3
         }
       },
       "team": "Utah Jazz",
       "teamId": "1610612762",
-      "verifiedAtUtc": "2026-12-03T08:05:53+00:00"
+      "verifiedAtUtc": "2026-12-04T08:06:58+00:00"
     },
     "WAS": {
       "abbreviation": "WAS",
@@ -821,24 +821,24 @@
       "stats": {
         "assistsPerGame": {
           "nbaRank": 26,
-          "value": 24.1
+          "value": 24.5
         },
         "pointsAllowedPerGame": {
           "nbaRank": 23,
-          "value": 116.1
+          "value": 116.5
         },
         "pointsPerGame": {
-          "nbaRank": 25,
-          "value": 109.3
+          "nbaRank": 24,
+          "value": 109.9
         },
         "reboundsPerGame": {
-          "nbaRank": 22,
-          "value": 42.3
+          "nbaRank": 21,
+          "value": 42.6
         }
       },
       "team": "Washington Wizards",
       "teamId": "1610612764",
-      "verifiedAtUtc": "2026-12-03T08:05:53+00:00"
+      "verifiedAtUtc": "2026-12-04T08:06:58+00:00"
     }
   },
   "schema": 1,

@@ -5151,9 +5151,57 @@
       },
       "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022600339.json",
       "timeUTC": "2026-12-03T01:00:00Z"
+    },
+    {
+      "away": {
+        "score": 121,
+        "team": "WAS",
+        "teamId": "1610612764"
+      },
+      "date": "2026-12-03",
+      "gameId": "0022600337",
+      "home": {
+        "score": 125,
+        "team": "MIA",
+        "teamId": "1610612748"
+      },
+      "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022600337.json",
+      "timeUTC": "2026-12-04T00:30:00Z"
+    },
+    {
+      "away": {
+        "score": 116,
+        "team": "CLE",
+        "teamId": "1610612739"
+      },
+      "date": "2026-12-03",
+      "gameId": "0022600338",
+      "home": {
+        "score": 104,
+        "team": "CHI",
+        "teamId": "1610612741"
+      },
+      "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022600338.json",
+      "timeUTC": "2026-12-04T01:00:00Z"
+    },
+    {
+      "away": {
+        "score": 109,
+        "team": "UTA",
+        "teamId": "1610612762"
+      },
+      "date": "2026-12-03",
+      "gameId": "0022600340",
+      "home": {
+        "score": 118,
+        "team": "POR",
+        "teamId": "1610612757"
+      },
+      "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022600340.json",
+      "timeUTC": "2026-12-04T03:00:00Z"
     }
   ],
-  "generatedAtUtc": "2026-12-03T08:06:35+00:00",
+  "generatedAtUtc": "2026-12-04T08:07:40+00:00",
   "schema": 1,
   "scope": "verified final regular season NBA boxscores",
   "season": "2026-27",
