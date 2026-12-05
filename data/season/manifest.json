@@ -1,207 +1,211 @@
 {
-  "allDatePagesRetrieved": false,
-  "candidateGameIds": 327,
-  "checkedAtUtc": "2026-12-04T21:08:31+00:00",
-  "completedGamesStored": 325,
+  "allDatePagesRetrieved": true,
+  "candidateGameIds": 329,
+  "checkedAtUtc": "2026-12-05T08:19:47+00:00",
+  "completedGamesStored": 327,
   "failedGameIds": {
-    "0022601202": "HTTPError: HTTP Error 403: Forbidden",
-    "0022601203": "HTTPError: HTTP Error 403: Forbidden"
+    "0022601201": "HTTPError: HTTP Error 403: Forbidden",
+    "0022601204": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "newGamesStored": 0,
+  "newGamesStored": 2,
   "notFinalGameIds": [],
   "officialDayPages": {
     "2026-10-20": {
-      "candidateIds": 3,
+      "candidateIds": 4,
       "status": "retrieved"
     },
     "2026-10-21": {
-      "candidateIds": 11,
+      "candidateIds": 12,
       "status": "retrieved"
     },
     "2026-10-22": {
-      "candidateIds": 2,
+      "candidateIds": 3,
       "status": "retrieved"
     },
     "2026-10-23": {
-      "candidateIds": 12,
+      "candidateIds": 13,
       "status": "retrieved"
     },
     "2026-10-24": {
-      "candidateIds": 8,
+      "candidateIds": 9,
       "status": "retrieved"
     },
     "2026-10-25": {
-      "candidateIds": 7,
+      "candidateIds": 8,
       "status": "retrieved"
     },
     "2026-10-26": {
-      "candidateIds": 9,
+      "candidateIds": 10,
       "status": "retrieved"
     },
     "2026-10-27": {
-      "candidateIds": 4,
+      "candidateIds": 5,
       "status": "retrieved"
     },
     "2026-10-28": {
-      "candidateIds": 12,
+      "candidateIds": 13,
       "status": "retrieved"
     },
     "2026-10-29": {
-      "candidateIds": 3,
+      "candidateIds": 4,
       "status": "retrieved"
     },
     "2026-10-30": {
-      "candidateIds": 10,
+      "candidateIds": 11,
       "status": "retrieved"
     },
     "2026-10-31": {
-      "candidateIds": 7,
+      "candidateIds": 8,
       "status": "retrieved"
     },
     "2026-11-01": {
-      "candidateIds": 4,
+      "candidateIds": 5,
       "status": "retrieved"
     },
     "2026-11-02": {
-      "candidateIds": 15,
+      "candidateIds": 16,
       "status": "retrieved"
     },
     "2026-11-03": {
-      "reason": "ValueError: No season game IDs in official daily page",
-      "status": "unavailable"
+      "candidateIds": 1,
+      "status": "retrieved"
     },
     "2026-11-04": {
-      "candidateIds": 14,
+      "candidateIds": 15,
       "status": "retrieved"
     },
     "2026-11-05": {
-      "candidateIds": 2,
+      "candidateIds": 3,
       "status": "retrieved"
     },
     "2026-11-06": {
-      "candidateIds": 9,
+      "candidateIds": 10,
       "status": "retrieved"
     },
     "2026-11-07": {
-      "candidateIds": 7,
+      "candidateIds": 8,
       "status": "retrieved"
     },
     "2026-11-08": {
-      "candidateIds": 7,
+      "candidateIds": 8,
       "status": "retrieved"
     },
     "2026-11-09": {
-      "candidateIds": 8,
+      "candidateIds": 9,
       "status": "retrieved"
     },
     "2026-11-10": {
-      "candidateIds": 6,
+      "candidateIds": 7,
       "status": "retrieved"
     },
     "2026-11-11": {
-      "candidateIds": 10,
+      "candidateIds": 11,
       "status": "retrieved"
     },
     "2026-11-12": {
-      "candidateIds": 4,
+      "candidateIds": 5,
       "status": "retrieved"
     },
     "2026-11-13": {
-      "candidateIds": 9,
+      "candidateIds": 10,
       "status": "retrieved"
     },
     "2026-11-14": {
-      "candidateIds": 5,
-      "status": "retrieved"
-    },
-    "2026-11-15": {
-      "candidateIds": 9,
-      "status": "retrieved"
-    },
-    "2026-11-16": {
-      "candidateIds": 8,
-      "status": "retrieved"
-    },
-    "2026-11-17": {
-      "candidateIds": 5,
-      "status": "retrieved"
-    },
-    "2026-11-18": {
-      "candidateIds": 12,
-      "status": "retrieved"
-    },
-    "2026-11-19": {
-      "candidateIds": 4,
-      "status": "retrieved"
-    },
-    "2026-11-20": {
-      "candidateIds": 9,
-      "status": "retrieved"
-    },
-    "2026-11-21": {
       "candidateIds": 6,
       "status": "retrieved"
     },
-    "2026-11-22": {
-      "candidateIds": 7,
-      "status": "retrieved"
-    },
-    "2026-11-23": {
+    "2026-11-15": {
       "candidateIds": 10,
       "status": "retrieved"
     },
-    "2026-11-24": {
-      "candidateIds": 3,
-      "status": "retrieved"
-    },
-    "2026-11-25": {
+    "2026-11-16": {
       "candidateIds": 9,
       "status": "retrieved"
     },
-    "2026-11-26": {
-      "reason": "ValueError: No season game IDs in official daily page",
-      "status": "unavailable"
-    },
-    "2026-11-27": {
-      "candidateIds": 11,
+    "2026-11-17": {
+      "candidateIds": 6,
       "status": "retrieved"
     },
-    "2026-11-28": {
+    "2026-11-18": {
+      "candidateIds": 13,
+      "status": "retrieved"
+    },
+    "2026-11-19": {
       "candidateIds": 5,
       "status": "retrieved"
     },
-    "2026-11-29": {
+    "2026-11-20": {
       "candidateIds": 10,
       "status": "retrieved"
     },
-    "2026-11-30": {
+    "2026-11-21": {
       "candidateIds": 7,
       "status": "retrieved"
     },
-    "2026-12-01": {
+    "2026-11-22": {
       "candidateIds": 8,
       "status": "retrieved"
     },
-    "2026-12-02": {
+    "2026-11-23": {
       "candidateIds": 11,
       "status": "retrieved"
     },
+    "2026-11-24": {
+      "candidateIds": 4,
+      "status": "retrieved"
+    },
+    "2026-11-25": {
+      "candidateIds": 10,
+      "status": "retrieved"
+    },
+    "2026-11-26": {
+      "candidateIds": 1,
+      "status": "retrieved"
+    },
+    "2026-11-27": {
+      "candidateIds": 12,
+      "status": "retrieved"
+    },
+    "2026-11-28": {
+      "candidateIds": 6,
+      "status": "retrieved"
+    },
+    "2026-11-29": {
+      "candidateIds": 11,
+      "status": "retrieved"
+    },
+    "2026-11-30": {
+      "candidateIds": 8,
+      "status": "retrieved"
+    },
+    "2026-12-01": {
+      "candidateIds": 9,
+      "status": "retrieved"
+    },
+    "2026-12-02": {
+      "candidateIds": 12,
+      "status": "retrieved"
+    },
     "2026-12-03": {
-      "candidateIds": 3,
+      "candidateIds": 4,
       "status": "retrieved"
     },
     "2026-12-04": {
       "candidateIds": 2,
       "status": "retrieved"
+    },
+    "2026-12-05": {
+      "candidateIds": 3,
+      "status": "retrieved"
     }
   },
   "participatingPlayers": 490,
-  "playerAppearances": 7182,
+  "playerAppearances": 7220,
   "schema": 1,
   "scopeWarning": "Only final NBA 2026-27 regular-season games recovered from official dated NBA.com game pages and verified official NBA game boxscores. A source failure or incomplete page makes coverage incomplete. No calculated ratings, season stats, or ranks.",
   "searchedDates": {
-    "count": 46,
-    "end": "2026-12-04",
+    "count": 47,
+    "end": "2026-12-05",
     "start": "2026-10-20"
   },
   "season": "2026-27"
