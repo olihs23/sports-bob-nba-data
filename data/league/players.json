@@ -3,6 +3,20 @@
     "1626157": {
       "games": [
         {
+          "3PA": 4,
+          "3PM": 1,
+          "AST": 2,
+          "FGA": 15,
+          "FGM": 9,
+          "FTA": 2,
+          "FTM": 1,
+          "PTS": 20,
+          "REB": 13,
+          "date": "2026-12-06",
+          "matchup": "NYK vs. WAS",
+          "minutesRounded": 33
+        },
+        {
           "3PA": 5,
           "3PM": 2,
           "AST": 7,
@@ -57,20 +71,6 @@
           "date": "2026-11-25",
           "matchup": "NYK vs. CLE",
           "minutesRounded": 33
-        },
-        {
-          "3PA": 4,
-          "3PM": 4,
-          "AST": 5,
-          "FGA": 14,
-          "FGM": 9,
-          "FTA": 12,
-          "FTM": 8,
-          "PTS": 30,
-          "REB": 13,
-          "date": "2026-11-22",
-          "matchup": "NYK vs. IND",
-          "minutesRounded": 29
         }
       ],
       "name": "Karl-Anthony Towns",
@@ -78,14 +78,14 @@
       "scope": "NBA.com latest five displayed games only",
       "season": "2026-27",
       "seasonAveragesOfficial": {
-        "APG": 4.3,
-        "PPG": 21.5,
+        "APG": 4.2,
+        "PPG": 21.4,
         "RPG": 13.3
       },
       "source": "https://www.nba.com/player/1626157",
       "sourceType": "NBA.com official player page",
       "teamAbbreviation": "NYK",
-      "verifiedAtUtc": "2026-12-06T20:51:40+00:00"
+      "verifiedAtUtc": "2026-12-07T08:50:32+00:00"
     },
     "1628369": {
       "games": [
@@ -172,7 +172,7 @@
       "source": "https://www.nba.com/player/1628369",
       "sourceType": "NBA.com official player page",
       "teamAbbreviation": "BOS",
-      "verifiedAtUtc": "2026-12-06T20:51:40+00:00"
+      "verifiedAtUtc": "2026-12-07T08:50:32+00:00"
     },
     "1628384": {
       "games": [
@@ -259,10 +259,24 @@
       "source": "https://www.nba.com/player/1628384",
       "sourceType": "NBA.com official player page",
       "teamAbbreviation": "NYK",
-      "verifiedAtUtc": "2026-12-06T20:51:40+00:00"
+      "verifiedAtUtc": "2026-12-07T08:50:32+00:00"
     },
     "1628404": {
       "games": [
+        {
+          "3PA": 5,
+          "3PM": 3,
+          "AST": 4,
+          "FGA": 9,
+          "FGM": 4,
+          "FTA": 5,
+          "FTM": 4,
+          "PTS": 15,
+          "REB": 8,
+          "date": "2026-12-06",
+          "matchup": "NYK vs. WAS",
+          "minutesRounded": 34
+        },
         {
           "3PA": 7,
           "3PM": 5,
@@ -318,20 +332,6 @@
           "date": "2026-11-22",
           "matchup": "NYK vs. IND",
           "minutesRounded": 39
-        },
-        {
-          "3PA": 4,
-          "3PM": 0,
-          "AST": 6,
-          "FGA": 7,
-          "FGM": 0,
-          "FTA": 0,
-          "FTM": 0,
-          "PTS": 0,
-          "REB": 8,
-          "date": "2026-11-21",
-          "matchup": "NYK vs. POR",
-          "minutesRounded": 35
         }
       ],
       "name": "Josh Hart",
@@ -340,16 +340,30 @@
       "season": "2026-27",
       "seasonAveragesOfficial": {
         "APG": 4.6,
-        "PPG": 7.6,
+        "PPG": 8.1,
         "RPG": 6.8
       },
       "source": "https://www.nba.com/player/1628404",
       "sourceType": "NBA.com official player page",
       "teamAbbreviation": "NYK",
-      "verifiedAtUtc": "2026-12-06T20:51:40+00:00"
+      "verifiedAtUtc": "2026-12-07T08:50:32+00:00"
     },
     "1628969": {
       "games": [
+        {
+          "3PA": 2,
+          "3PM": 1,
+          "AST": 8,
+          "FGA": 9,
+          "FGM": 5,
+          "FTA": 0,
+          "FTM": 0,
+          "PTS": 11,
+          "REB": 2,
+          "date": "2026-12-06",
+          "matchup": "NYK vs. WAS",
+          "minutesRounded": 31
+        },
         {
           "3PA": 16,
           "3PM": 4,
@@ -405,20 +419,6 @@
           "date": "2026-11-27",
           "matchup": "NYK vs. MIA",
           "minutesRounded": 34
-        },
-        {
-          "3PA": 4,
-          "3PM": 1,
-          "AST": 2,
-          "FGA": 15,
-          "FGM": 9,
-          "FTA": 0,
-          "FTM": 0,
-          "PTS": 19,
-          "REB": 8,
-          "date": "2026-11-25",
-          "matchup": "NYK vs. CLE",
-          "minutesRounded": 37
         }
       ],
       "name": "Mikal Bridges",
@@ -426,17 +426,31 @@
       "scope": "NBA.com latest five displayed games only",
       "season": "2026-27",
       "seasonAveragesOfficial": {
-        "APG": 2.5,
-        "PPG": 9.6,
-        "RPG": 3.7
+        "APG": 2.7,
+        "PPG": 9.7,
+        "RPG": 3.6
       },
       "source": "https://www.nba.com/player/1628969",
       "sourceType": "NBA.com official player page",
       "teamAbbreviation": "NYK",
-      "verifiedAtUtc": "2026-12-06T20:51:40+00:00"
+      "verifiedAtUtc": "2026-12-07T08:50:32+00:00"
     },
     "1628973": {
       "games": [
+        {
+          "3PA": 7,
+          "3PM": 3,
+          "AST": 7,
+          "FGA": 26,
+          "FGM": 15,
+          "FTA": 5,
+          "FTM": 4,
+          "PTS": 37,
+          "REB": 3,
+          "date": "2026-12-06",
+          "matchup": "NYK vs. WAS",
+          "minutesRounded": 38
+        },
         {
           "3PA": 3,
           "3PM": 1,
@@ -492,20 +506,6 @@
           "date": "2026-11-27",
           "matchup": "NYK vs. MIA",
           "minutesRounded": 40
-        },
-        {
-          "3PA": 8,
-          "3PM": 2,
-          "AST": 5,
-          "FGA": 22,
-          "FGM": 6,
-          "FTA": 6,
-          "FTM": 5,
-          "PTS": 19,
-          "REB": 3,
-          "date": "2026-11-25",
-          "matchup": "NYK vs. CLE",
-          "minutesRounded": 36
         }
       ],
       "name": "Jalen Brunson",
@@ -514,13 +514,13 @@
       "season": "2026-27",
       "seasonAveragesOfficial": {
         "APG": 6.0,
-        "PPG": 25.3,
+        "PPG": 25.8,
         "RPG": 3.1
       },
       "source": "https://www.nba.com/player/1628973",
       "sourceType": "NBA.com official player page",
       "teamAbbreviation": "NYK",
-      "verifiedAtUtc": "2026-12-06T20:51:40+00:00"
+      "verifiedAtUtc": "2026-12-07T08:50:32+00:00"
     }
   },
   "schema": 1,

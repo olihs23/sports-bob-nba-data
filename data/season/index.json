@@ -5263,9 +5263,121 @@
       },
       "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022601204.json",
       "timeUTC": "2026-12-06T03:00:00Z"
+    },
+    {
+      "away": {
+        "score": 110,
+        "team": "PHX",
+        "teamId": "1610612756"
+      },
+      "date": "2026-12-06",
+      "gameId": "0022601205",
+      "home": {
+        "score": 121,
+        "team": "HOU",
+        "teamId": "1610612745"
+      },
+      "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022601205.json",
+      "timeUTC": "2026-12-06T20:30:00Z"
+    },
+    {
+      "away": {
+        "score": 109,
+        "team": "MIL",
+        "teamId": "1610612749"
+      },
+      "date": "2026-12-06",
+      "gameId": "0022601206",
+      "home": {
+        "score": 136,
+        "team": "UTA",
+        "teamId": "1610612762"
+      },
+      "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022601206.json",
+      "timeUTC": "2026-12-06T22:00:00Z"
+    },
+    {
+      "away": {
+        "score": 118,
+        "team": "ORL",
+        "teamId": "1610612753"
+      },
+      "date": "2026-12-06",
+      "gameId": "0022601207",
+      "home": {
+        "score": 105,
+        "team": "CLE",
+        "teamId": "1610612739"
+      },
+      "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022601207.json",
+      "timeUTC": "2026-12-06T23:00:00Z"
+    },
+    {
+      "away": {
+        "score": 115,
+        "team": "WAS",
+        "teamId": "1610612764"
+      },
+      "date": "2026-12-06",
+      "gameId": "0022601208",
+      "home": {
+        "score": 112,
+        "team": "NYK",
+        "teamId": "1610612752"
+      },
+      "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022601208.json",
+      "timeUTC": "2026-12-06T23:00:00Z"
+    },
+    {
+      "away": {
+        "score": 104,
+        "team": "LAC",
+        "teamId": "1610612746"
+      },
+      "date": "2026-12-06",
+      "gameId": "0022601209",
+      "home": {
+        "score": 105,
+        "team": "MIN",
+        "teamId": "1610612750"
+      },
+      "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022601209.json",
+      "timeUTC": "2026-12-07T00:00:00Z"
+    },
+    {
+      "away": {
+        "score": 117,
+        "team": "LAL",
+        "teamId": "1610612747"
+      },
+      "date": "2026-12-06",
+      "gameId": "0022601210",
+      "home": {
+        "score": 113,
+        "team": "OKC",
+        "teamId": "1610612760"
+      },
+      "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022601210.json",
+      "timeUTC": "2026-12-07T00:00:00Z"
+    },
+    {
+      "away": {
+        "score": 102,
+        "team": "SAC",
+        "teamId": "1610612758"
+      },
+      "date": "2026-12-06",
+      "gameId": "0022601211",
+      "home": {
+        "score": 115,
+        "team": "DEN",
+        "teamId": "1610612743"
+      },
+      "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022601211.json",
+      "timeUTC": "2026-12-07T02:00:00Z"
     }
   ],
-  "generatedAtUtc": "2026-12-06T20:51:47+00:00",
+  "generatedAtUtc": "2026-12-07T08:50:42+00:00",
   "schema": 1,
   "scope": "verified final regular season NBA boxscores",
   "season": "2026-27",

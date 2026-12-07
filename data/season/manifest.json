@@ -1,20 +1,16 @@
 {
   "allDatePagesRetrieved": true,
-  "candidateGameIds": 336,
-  "checkedAtUtc": "2026-12-06T20:51:47+00:00",
-  "completedGamesStored": 329,
+  "candidateGameIds": 340,
+  "checkedAtUtc": "2026-12-07T08:50:42+00:00",
+  "completedGamesStored": 336,
   "failedGameIds": {
-    "0022601206": "HTTPError: HTTP Error 403: Forbidden",
-    "0022601207": "HTTPError: HTTP Error 403: Forbidden",
-    "0022601208": "HTTPError: HTTP Error 403: Forbidden",
-    "0022601209": "HTTPError: HTTP Error 403: Forbidden",
-    "0022601210": "HTTPError: HTTP Error 403: Forbidden",
-    "0022601211": "HTTPError: HTTP Error 403: Forbidden"
+    "0022601212": "HTTPError: HTTP Error 403: Forbidden",
+    "0022601213": "HTTPError: HTTP Error 403: Forbidden",
+    "0022601214": "HTTPError: HTTP Error 403: Forbidden",
+    "0022601215": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "newGamesStored": 0,
-  "notFinalGameIds": [
-    "0022601205"
-  ],
+  "newGamesStored": 7,
+  "notFinalGameIds": [],
   "officialDayPages": {
     "2026-10-20": {
       "candidateIds": 4,
@@ -207,15 +203,19 @@
     "2026-12-06": {
       "candidateIds": 8,
       "status": "retrieved"
+    },
+    "2026-12-07": {
+      "candidateIds": 5,
+      "status": "retrieved"
     }
   },
-  "participatingPlayers": 490,
-  "playerAppearances": 7269,
+  "participatingPlayers": 491,
+  "playerAppearances": 7423,
   "schema": 1,
   "scopeWarning": "Only final NBA 2026-27 regular-season games recovered from official dated NBA.com game pages and verified official NBA game boxscores. A source failure or incomplete page makes coverage incomplete. No calculated ratings, season stats, or ranks.",
   "searchedDates": {
-    "count": 48,
-    "end": "2026-12-06",
+    "count": 49,
+    "end": "2026-12-07",
     "start": "2026-10-20"
   },
   "season": "2026-27"
