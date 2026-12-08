@@ -5375,9 +5375,73 @@
       },
       "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022601211.json",
       "timeUTC": "2026-12-07T02:00:00Z"
+    },
+    {
+      "away": {
+        "score": 110,
+        "team": "MIA",
+        "teamId": "1610612748"
+      },
+      "date": "2026-12-07",
+      "gameId": "0022601212",
+      "home": {
+        "score": 138,
+        "team": "IND",
+        "teamId": "1610612754"
+      },
+      "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022601212.json",
+      "timeUTC": "2026-12-08T00:00:00Z"
+    },
+    {
+      "away": {
+        "score": 111,
+        "team": "CHA",
+        "teamId": "1610612766"
+      },
+      "date": "2026-12-07",
+      "gameId": "0022601213",
+      "home": {
+        "score": 117,
+        "team": "TOR",
+        "teamId": "1610612761"
+      },
+      "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022601213.json",
+      "timeUTC": "2026-12-08T00:30:00Z"
+    },
+    {
+      "away": {
+        "score": 118,
+        "team": "BKN",
+        "teamId": "1610612751"
+      },
+      "date": "2026-12-07",
+      "gameId": "0022601214",
+      "home": {
+        "score": 91,
+        "team": "CHI",
+        "teamId": "1610612741"
+      },
+      "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022601214.json",
+      "timeUTC": "2026-12-08T01:00:00Z"
+    },
+    {
+      "away": {
+        "score": 120,
+        "team": "GSW",
+        "teamId": "1610612744"
+      },
+      "date": "2026-12-07",
+      "gameId": "0022601215",
+      "home": {
+        "score": 119,
+        "team": "NOP",
+        "teamId": "1610612740"
+      },
+      "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022601215.json",
+      "timeUTC": "2026-12-08T01:00:00Z"
     }
   ],
-  "generatedAtUtc": "2026-12-08T02:30:09+00:00",
+  "generatedAtUtc": "2026-12-08T18:59:05+00:00",
   "schema": 1,
   "scope": "verified final regular season NBA boxscores",
   "season": "2026-27",
