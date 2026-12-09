@@ -85,10 +85,24 @@
       "source": "https://www.nba.com/player/1626157",
       "sourceType": "NBA.com official player page",
       "teamAbbreviation": "NYK",
-      "verifiedAtUtc": "2026-12-08T18:58:54+00:00"
+      "verifiedAtUtc": "2026-12-09T11:55:02+00:00"
     },
     "1628369": {
       "games": [
+        {
+          "3PA": 11,
+          "3PM": 7,
+          "AST": 3,
+          "FGA": 17,
+          "FGM": 10,
+          "FTA": 7,
+          "FTM": 6,
+          "PTS": 33,
+          "REB": 10,
+          "date": "2026-12-08",
+          "matchup": "BOS @ ATL",
+          "minutesRounded": 37
+        },
         {
           "3PA": 6,
           "3PM": 4,
@@ -144,20 +158,6 @@
           "date": "2026-11-29",
           "matchup": "BOS @ SAS",
           "minutesRounded": 31
-        },
-        {
-          "3PA": 6,
-          "3PM": 1,
-          "AST": 5,
-          "FGA": 22,
-          "FGM": 8,
-          "FTA": 4,
-          "FTM": 3,
-          "PTS": 20,
-          "REB": 9,
-          "date": "2026-11-27",
-          "matchup": "BOS vs. ATL",
-          "minutesRounded": 38
         }
       ],
       "name": "Jayson Tatum",
@@ -165,14 +165,14 @@
       "scope": "NBA.com latest five displayed games only",
       "season": "2026-27",
       "seasonAveragesOfficial": {
-        "APG": 6.9,
-        "PPG": 26.0,
-        "RPG": 7.1
+        "APG": 6.7,
+        "PPG": 26.3,
+        "RPG": 7.2
       },
       "source": "https://www.nba.com/player/1628369",
       "sourceType": "NBA.com official player page",
       "teamAbbreviation": "BOS",
-      "verifiedAtUtc": "2026-12-08T18:58:54+00:00"
+      "verifiedAtUtc": "2026-12-09T11:55:02+00:00"
     },
     "1628384": {
       "games": [
@@ -259,7 +259,7 @@
       "source": "https://www.nba.com/player/1628384",
       "sourceType": "NBA.com official player page",
       "teamAbbreviation": "NYK",
-      "verifiedAtUtc": "2026-12-08T18:58:54+00:00"
+      "verifiedAtUtc": "2026-12-09T11:55:02+00:00"
     },
     "1628404": {
       "games": [
@@ -346,7 +346,7 @@
       "source": "https://www.nba.com/player/1628404",
       "sourceType": "NBA.com official player page",
       "teamAbbreviation": "NYK",
-      "verifiedAtUtc": "2026-12-08T18:58:54+00:00"
+      "verifiedAtUtc": "2026-12-09T11:55:02+00:00"
     },
     "1628969": {
       "games": [
@@ -433,7 +433,7 @@
       "source": "https://www.nba.com/player/1628969",
       "sourceType": "NBA.com official player page",
       "teamAbbreviation": "NYK",
-      "verifiedAtUtc": "2026-12-08T18:58:54+00:00"
+      "verifiedAtUtc": "2026-12-09T11:55:02+00:00"
     },
     "1628973": {
       "games": [
@@ -520,7 +520,7 @@
       "source": "https://www.nba.com/player/1628973",
       "sourceType": "NBA.com official player page",
       "teamAbbreviation": "NYK",
-      "verifiedAtUtc": "2026-12-08T18:58:54+00:00"
+      "verifiedAtUtc": "2026-12-09T11:55:02+00:00"
     }
   },
   "schema": 1,

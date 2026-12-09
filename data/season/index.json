@@ -5439,9 +5439,41 @@
       },
       "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022601215.json",
       "timeUTC": "2026-12-08T01:00:00Z"
+    },
+    {
+      "away": {
+        "score": 111,
+        "team": "BOS",
+        "teamId": "1610612738"
+      },
+      "date": "2026-12-08",
+      "gameId": "0022601229",
+      "home": {
+        "score": 97,
+        "team": "ATL",
+        "teamId": "1610612737"
+      },
+      "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022601229.json",
+      "timeUTC": "2026-12-09T00:00:00Z"
+    },
+    {
+      "away": {
+        "score": 109,
+        "team": "SAS",
+        "teamId": "1610612759"
+      },
+      "date": "2026-12-08",
+      "gameId": "0022601230",
+      "home": {
+        "score": 91,
+        "team": "MEM",
+        "teamId": "1610612763"
+      },
+      "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022601230.json",
+      "timeUTC": "2026-12-09T02:30:00Z"
     }
   ],
-  "generatedAtUtc": "2026-12-08T18:59:05+00:00",
+  "generatedAtUtc": "2026-12-09T11:55:09+00:00",
   "schema": 1,
   "scope": "verified final regular season NBA boxscores",
   "season": "2026-27",
