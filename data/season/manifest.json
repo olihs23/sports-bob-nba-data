@@ -1,10 +1,10 @@
 {
   "allDatePagesRetrieved": true,
   "candidateGameIds": 342,
-  "checkedAtUtc": "2026-12-09T11:55:09+00:00",
+  "checkedAtUtc": "2026-12-10T03:32:11+00:00",
   "completedGamesStored": 342,
   "failedGameIds": {},
-  "newGamesStored": 2,
+  "newGamesStored": 0,
   "notFinalGameIds": [],
   "officialDayPages": {
     "2026-10-20": {
