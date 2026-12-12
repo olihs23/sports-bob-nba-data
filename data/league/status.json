@@ -31,7 +31,7 @@
     "UTA",
     "WAS"
   ],
-  "checkedAtUtc": "2026-12-11T15:39:36+00:00",
+  "checkedAtUtc": "2026-12-12T09:52:47+00:00",
   "schema": 1,
   "sources": {
     "ATL": {
@@ -95,13 +95,9 @@
       }
     },
     "DAL": {
-      "rosters": {
-        "count": 18,
-        "status": "verified"
-      },
-      "teams": {
-        "count": 0,
-        "status": "verified"
+      "page": {
+        "reason": "HTTP Error 502: Bad Gateway",
+        "status": "unavailable"
       }
     },
     "DEN": {
