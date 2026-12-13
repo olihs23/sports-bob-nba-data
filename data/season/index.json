@@ -5775,9 +5775,41 @@
       },
       "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022600346.json",
       "timeUTC": "2026-12-13T02:00:00Z"
+    },
+    {
+      "away": {
+        "score": 137,
+        "team": "DEN",
+        "teamId": "1610612743"
+      },
+      "date": "2026-12-12",
+      "gameId": "0022600347",
+      "home": {
+        "score": 123,
+        "team": "UTA",
+        "teamId": "1610612762"
+      },
+      "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022600347.json",
+      "timeUTC": "2026-12-13T02:30:00Z"
+    },
+    {
+      "away": {
+        "score": 121,
+        "team": "ATL",
+        "teamId": "1610612737"
+      },
+      "date": "2026-12-12",
+      "gameId": "0022600348",
+      "home": {
+        "score": 114,
+        "team": "POR",
+        "teamId": "1610612757"
+      },
+      "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022600348.json",
+      "timeUTC": "2026-12-13T03:00:00Z"
     }
   ],
-  "generatedAtUtc": "2026-12-13T04:51:21+00:00",
+  "generatedAtUtc": "2026-12-13T22:09:07+00:00",
   "schema": 1,
   "scope": "verified final regular season NBA boxscores",
   "season": "2026-27",
