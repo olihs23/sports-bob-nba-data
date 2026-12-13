@@ -85,7 +85,7 @@
       "source": "https://www.nba.com/player/1626157",
       "sourceType": "NBA.com official player page",
       "teamAbbreviation": "NYK",
-      "verifiedAtUtc": "2026-12-12T09:53:19+00:00"
+      "verifiedAtUtc": "2026-12-13T04:51:12+00:00"
     },
     "1628369": {
       "games": [
@@ -172,7 +172,7 @@
       "source": "https://www.nba.com/player/1628369",
       "sourceType": "NBA.com official player page",
       "teamAbbreviation": "BOS",
-      "verifiedAtUtc": "2026-12-12T09:53:19+00:00"
+      "verifiedAtUtc": "2026-12-13T04:51:12+00:00"
     },
     "1628384": {
       "games": [
@@ -259,7 +259,7 @@
       "source": "https://www.nba.com/player/1628384",
       "sourceType": "NBA.com official player page",
       "teamAbbreviation": "NYK",
-      "verifiedAtUtc": "2026-12-12T09:53:19+00:00"
+      "verifiedAtUtc": "2026-12-13T04:51:12+00:00"
     },
     "1628404": {
       "games": [
@@ -346,10 +346,24 @@
       "source": "https://www.nba.com/player/1628404",
       "sourceType": "NBA.com official player page",
       "teamAbbreviation": "NYK",
-      "verifiedAtUtc": "2026-12-12T09:53:19+00:00"
+      "verifiedAtUtc": "2026-12-13T04:51:12+00:00"
     },
     "1628969": {
       "games": [
+        {
+          "3PA": 9,
+          "3PM": 4,
+          "AST": 4,
+          "FGA": 11,
+          "FGM": 4,
+          "FTA": 6,
+          "FTM": 4,
+          "PTS": 16,
+          "REB": 7,
+          "date": "2026-12-12",
+          "matchup": "NYK @ MIA",
+          "minutesRounded": 38
+        },
         {
           "3PA": 4,
           "3PM": 1,
@@ -405,20 +419,6 @@
           "date": "2026-12-01",
           "matchup": "NYK @ CHI",
           "minutesRounded": 37
-        },
-        {
-          "3PA": 2,
-          "3PM": 0,
-          "AST": 5,
-          "FGA": 7,
-          "FGM": 3,
-          "FTA": 0,
-          "FTM": 0,
-          "PTS": 6,
-          "REB": 2,
-          "date": "2026-11-29",
-          "matchup": "NYK vs. ATL",
-          "minutesRounded": 29
         }
       ],
       "name": "Mikal Bridges",
@@ -433,7 +433,7 @@
       "source": "https://www.nba.com/player/1628969",
       "sourceType": "NBA.com official player page",
       "teamAbbreviation": "NYK",
-      "verifiedAtUtc": "2026-12-12T09:53:19+00:00"
+      "verifiedAtUtc": "2026-12-13T04:51:12+00:00"
     },
     "1628973": {
       "games": [
@@ -520,7 +520,7 @@
       "source": "https://www.nba.com/player/1628973",
       "sourceType": "NBA.com official player page",
       "teamAbbreviation": "NYK",
-      "verifiedAtUtc": "2026-12-12T09:53:19+00:00"
+      "verifiedAtUtc": "2026-12-13T04:51:12+00:00"
     }
   },
   "schema": 1,
