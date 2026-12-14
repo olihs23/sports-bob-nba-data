@@ -31,7 +31,7 @@
     "UTA",
     "WAS"
   ],
-  "checkedAtUtc": "2026-12-13T22:08:18+00:00",
+  "checkedAtUtc": "2026-12-14T14:48:40+00:00",
   "schema": 1,
   "sources": {
     "ATL": {
@@ -76,7 +76,7 @@
     },
     "CHI": {
       "rosters": {
-        "count": 17,
+        "count": 18,
         "status": "verified"
       },
       "teams": {

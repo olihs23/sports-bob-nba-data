@@ -1,19 +1,23 @@
 {
   "allDatePagesRetrieved": true,
-  "candidateGameIds": 369,
-  "checkedAtUtc": "2026-12-13T22:09:07+00:00",
-  "completedGamesStored": 363,
+  "candidateGameIds": 380,
+  "checkedAtUtc": "2026-12-14T14:49:22+00:00",
+  "completedGamesStored": 369,
   "failedGameIds": {
-    "0022600352": "HTTPError: HTTP Error 403: Forbidden",
-    "0022600353": "HTTPError: HTTP Error 403: Forbidden",
-    "0022600354": "HTTPError: HTTP Error 403: Forbidden"
+    "0022600355": "HTTPError: HTTP Error 403: Forbidden",
+    "0022600356": "HTTPError: HTTP Error 403: Forbidden",
+    "0022600357": "HTTPError: HTTP Error 403: Forbidden",
+    "0022600358": "HTTPError: HTTP Error 403: Forbidden",
+    "0022600359": "HTTPError: HTTP Error 403: Forbidden",
+    "0022600360": "HTTPError: HTTP Error 403: Forbidden",
+    "0022600361": "HTTPError: HTTP Error 403: Forbidden",
+    "0022600362": "HTTPError: HTTP Error 403: Forbidden",
+    "0022600363": "HTTPError: HTTP Error 403: Forbidden",
+    "0022600364": "HTTPError: HTTP Error 403: Forbidden",
+    "0022600365": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "newGamesStored": 2,
-  "notFinalGameIds": [
-    "0022600349",
-    "0022600350",
-    "0022600351"
-  ],
+  "newGamesStored": 6,
+  "notFinalGameIds": [],
   "officialDayPages": {
     "2026-10-20": {
       "candidateIds": 5,
@@ -234,15 +238,19 @@
     "2026-12-13": {
       "candidateIds": 8,
       "status": "retrieved"
+    },
+    "2026-12-14": {
+      "candidateIds": 13,
+      "status": "retrieved"
     }
   },
-  "participatingPlayers": 493,
-  "playerAppearances": 8021,
+  "participatingPlayers": 495,
+  "playerAppearances": 8150,
   "schema": 1,
   "scopeWarning": "Only final NBA 2026-27 regular-season games recovered from official dated NBA.com game pages and verified official NBA game boxscores. A source failure or incomplete page makes coverage incomplete. No calculated ratings, season stats, or ranks.",
   "searchedDates": {
-    "count": 55,
-    "end": "2026-12-13",
+    "count": 56,
+    "end": "2026-12-14",
     "start": "2026-10-20"
   },
   "season": "2026-27"
