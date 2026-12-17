@@ -31,7 +31,7 @@
     "UTA",
     "WAS"
   ],
-  "checkedAtUtc": "2026-12-16T21:20:59+00:00",
+  "checkedAtUtc": "2026-12-17T06:27:53+00:00",
   "schema": 1,
   "sources": {
     "ATL": {
@@ -106,7 +106,7 @@
     },
     "DEN": {
       "rosters": {
-        "count": 17,
+        "count": 18,
         "status": "verified"
       },
       "teams": {
@@ -156,7 +156,7 @@
     },
     "LAC": {
       "rosters": {
-        "count": 18,
+        "count": 17,
         "status": "verified"
       },
       "teams": {
