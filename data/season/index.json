@@ -6319,9 +6319,57 @@
       },
       "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022600380.json",
       "timeUTC": "2026-12-17T02:30:00Z"
+    },
+    {
+      "away": {
+        "score": 108,
+        "team": "POR",
+        "teamId": "1610612757"
+      },
+      "date": "2026-12-17",
+      "gameId": "0022600381",
+      "home": {
+        "score": 100,
+        "team": "IND",
+        "teamId": "1610612754"
+      },
+      "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022600381.json",
+      "timeUTC": "2026-12-18T00:00:00Z"
+    },
+    {
+      "away": {
+        "score": 108,
+        "team": "DAL",
+        "teamId": "1610612742"
+      },
+      "date": "2026-12-17",
+      "gameId": "0022600382",
+      "home": {
+        "score": 111,
+        "team": "PHI",
+        "teamId": "1610612755"
+      },
+      "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022600382.json",
+      "timeUTC": "2026-12-18T00:00:00Z"
+    },
+    {
+      "away": {
+        "score": 122,
+        "team": "ATL",
+        "teamId": "1610612737"
+      },
+      "date": "2026-12-17",
+      "gameId": "0022600383",
+      "home": {
+        "score": 115,
+        "team": "DEN",
+        "teamId": "1610612743"
+      },
+      "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022600383.json",
+      "timeUTC": "2026-12-18T02:00:00Z"
     }
   ],
-  "generatedAtUtc": "2026-12-17T22:25:26+00:00",
+  "generatedAtUtc": "2026-12-18T05:49:40+00:00",
   "schema": 1,
   "scope": "verified final regular season NBA boxscores",
   "season": "2026-27",
