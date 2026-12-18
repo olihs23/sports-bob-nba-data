@@ -1,7 +1,7 @@
 {
-  "allDatePagesRetrieved": true,
+  "allDatePagesRetrieved": false,
   "candidateGameIds": 410,
-  "checkedAtUtc": "2026-12-18T13:16:10+00:00",
+  "checkedAtUtc": "2026-12-18T22:22:46+00:00",
   "completedGamesStored": 398,
   "failedGameIds": {
     "0022600384": "HTTPError: HTTP Error 403: Forbidden",
@@ -21,71 +21,71 @@
   "notFinalGameIds": [],
   "officialDayPages": {
     "2026-10-20": {
-      "candidateIds": 4,
+      "candidateIds": 3,
       "status": "retrieved"
     },
     "2026-10-21": {
-      "candidateIds": 12,
-      "status": "retrieved"
-    },
-    "2026-10-22": {
-      "candidateIds": 3,
-      "status": "retrieved"
-    },
-    "2026-10-23": {
-      "candidateIds": 13,
-      "status": "retrieved"
-    },
-    "2026-10-24": {
-      "candidateIds": 9,
-      "status": "retrieved"
-    },
-    "2026-10-25": {
-      "candidateIds": 8,
-      "status": "retrieved"
-    },
-    "2026-10-26": {
-      "candidateIds": 10,
-      "status": "retrieved"
-    },
-    "2026-10-27": {
-      "candidateIds": 5,
-      "status": "retrieved"
-    },
-    "2026-10-28": {
-      "candidateIds": 13,
-      "status": "retrieved"
-    },
-    "2026-10-29": {
-      "candidateIds": 4,
-      "status": "retrieved"
-    },
-    "2026-10-30": {
       "candidateIds": 11,
       "status": "retrieved"
     },
-    "2026-10-31": {
+    "2026-10-22": {
+      "candidateIds": 2,
+      "status": "retrieved"
+    },
+    "2026-10-23": {
+      "candidateIds": 12,
+      "status": "retrieved"
+    },
+    "2026-10-24": {
       "candidateIds": 8,
       "status": "retrieved"
     },
+    "2026-10-25": {
+      "candidateIds": 7,
+      "status": "retrieved"
+    },
+    "2026-10-26": {
+      "candidateIds": 9,
+      "status": "retrieved"
+    },
+    "2026-10-27": {
+      "candidateIds": 4,
+      "status": "retrieved"
+    },
+    "2026-10-28": {
+      "candidateIds": 12,
+      "status": "retrieved"
+    },
+    "2026-10-29": {
+      "candidateIds": 3,
+      "status": "retrieved"
+    },
+    "2026-10-30": {
+      "candidateIds": 10,
+      "status": "retrieved"
+    },
+    "2026-10-31": {
+      "candidateIds": 7,
+      "status": "retrieved"
+    },
     "2026-11-01": {
-      "candidateIds": 5,
+      "candidateIds": 4,
       "status": "retrieved"
     },
     "2026-11-02": {
-      "candidateIds": 16,
-      "status": "retrieved"
-    },
-    "2026-11-03": {
-      "candidateIds": 1,
-      "status": "retrieved"
-    },
-    "2026-11-04": {
       "candidateIds": 15,
       "status": "retrieved"
     },
+    "2026-11-03": {
+      "reason": "ValueError: No season game IDs in official daily page",
+      "status": "unavailable"
+    },
+    "2026-11-04": {
+      "candidateIds": 14,
+      "status": "retrieved"
+    },
     "2026-11-05": {
-      "candidateIds": 3,
+      "candidateIds": 2,
       "status": "retrieved"
     },
     "2026-11-06": {
@@ -93,155 +93,155 @@
       "status": "retrieved"
     },
     "2026-11-07": {
-      "candidateIds": 8,
+      "candidateIds": 7,
       "status": "retrieved"
     },
     "2026-11-08": {
-      "candidateIds": 8,
+      "candidateIds": 7,
       "status": "retrieved"
     },
     "2026-11-09": {
-      "candidateIds": 9,
+      "candidateIds": 8,
       "status": "retrieved"
     },
     "2026-11-10": {
-      "candidateIds": 7,
+      "candidateIds": 6,
       "status": "retrieved"
     },
     "2026-11-11": {
-      "candidateIds": 11,
+      "candidateIds": 10,
       "status": "retrieved"
     },
     "2026-11-12": {
-      "candidateIds": 5,
+      "candidateIds": 4,
       "status": "retrieved"
     },
     "2026-11-13": {
-      "candidateIds": 10,
+      "candidateIds": 9,
       "status": "retrieved"
     },
     "2026-11-14": {
-      "candidateIds": 6,
+      "candidateIds": 5,
       "status": "retrieved"
     },
     "2026-11-15": {
-      "candidateIds": 10,
+      "candidateIds": 9,
       "status": "retrieved"
     },
     "2026-11-16": {
-      "candidateIds": 9,
+      "candidateIds": 8,
       "status": "retrieved"
     },
     "2026-11-17": {
-      "candidateIds": 6,
+      "candidateIds": 5,
       "status": "retrieved"
     },
     "2026-11-18": {
-      "candidateIds": 13,
+      "candidateIds": 12,
       "status": "retrieved"
     },
     "2026-11-19": {
-      "candidateIds": 5,
+      "candidateIds": 4,
       "status": "retrieved"
     },
     "2026-11-20": {
-      "candidateIds": 10,
+      "candidateIds": 9,
       "status": "retrieved"
     },
     "2026-11-21": {
-      "candidateIds": 7,
-      "status": "retrieved"
-    },
-    "2026-11-22": {
-      "candidateIds": 8,
-      "status": "retrieved"
-    },
-    "2026-11-23": {
-      "candidateIds": 11,
-      "status": "retrieved"
-    },
-    "2026-11-24": {
-      "candidateIds": 4,
-      "status": "retrieved"
-    },
-    "2026-11-25": {
-      "candidateIds": 10,
-      "status": "retrieved"
-    },
-    "2026-11-26": {
-      "candidateIds": 1,
-      "status": "retrieved"
-    },
-    "2026-11-27": {
-      "candidateIds": 12,
-      "status": "retrieved"
-    },
-    "2026-11-28": {
       "candidateIds": 6,
       "status": "retrieved"
     },
-    "2026-11-29": {
-      "candidateIds": 11,
-      "status": "retrieved"
-    },
-    "2026-11-30": {
-      "candidateIds": 8,
-      "status": "retrieved"
-    },
-    "2026-12-01": {
-      "candidateIds": 9,
-      "status": "retrieved"
-    },
-    "2026-12-02": {
-      "candidateIds": 12,
-      "status": "retrieved"
-    },
-    "2026-12-03": {
-      "candidateIds": 4,
-      "status": "retrieved"
-    },
-    "2026-12-04": {
-      "candidateIds": 3,
-      "status": "retrieved"
-    },
-    "2026-12-05": {
-      "candidateIds": 3,
-      "status": "retrieved"
-    },
-    "2026-12-06": {
-      "candidateIds": 8,
-      "status": "retrieved"
-    },
-    "2026-12-07": {
-      "candidateIds": 5,
-      "status": "retrieved"
-    },
-    "2026-12-08": {
-      "candidateIds": 3,
-      "status": "retrieved"
-    },
-    "2026-12-09": {
-      "candidateIds": 1,
-      "status": "retrieved"
-    },
-    "2026-12-10": {
-      "candidateIds": 14,
-      "status": "retrieved"
-    },
-    "2026-12-11": {
-      "candidateIds": 1,
-      "status": "retrieved"
-    },
-    "2026-12-12": {
-      "candidateIds": 9,
-      "status": "retrieved"
-    },
-    "2026-12-13": {
+    "2026-11-22": {
       "candidateIds": 7,
       "status": "retrieved"
     },
+    "2026-11-23": {
+      "candidateIds": 10,
+      "status": "retrieved"
+    },
+    "2026-11-24": {
+      "candidateIds": 3,
+      "status": "retrieved"
+    },
+    "2026-11-25": {
+      "candidateIds": 9,
+      "status": "retrieved"
+    },
+    "2026-11-26": {
+      "reason": "ValueError: No season game IDs in official daily page",
+      "status": "unavailable"
+    },
+    "2026-11-27": {
+      "candidateIds": 11,
+      "status": "retrieved"
+    },
+    "2026-11-28": {
+      "candidateIds": 5,
+      "status": "retrieved"
+    },
+    "2026-11-29": {
+      "candidateIds": 10,
+      "status": "retrieved"
+    },
+    "2026-11-30": {
+      "candidateIds": 7,
+      "status": "retrieved"
+    },
+    "2026-12-01": {
+      "candidateIds": 8,
+      "status": "retrieved"
+    },
+    "2026-12-02": {
+      "candidateIds": 11,
+      "status": "retrieved"
+    },
+    "2026-12-03": {
+      "candidateIds": 3,
+      "status": "retrieved"
+    },
+    "2026-12-04": {
+      "candidateIds": 2,
+      "status": "retrieved"
+    },
+    "2026-12-05": {
+      "candidateIds": 2,
+      "status": "retrieved"
+    },
+    "2026-12-06": {
+      "candidateIds": 7,
+      "status": "retrieved"
+    },
+    "2026-12-07": {
+      "candidateIds": 4,
+      "status": "retrieved"
+    },
+    "2026-12-08": {
+      "candidateIds": 2,
+      "status": "retrieved"
+    },
+    "2026-12-09": {
+      "reason": "ValueError: No season game IDs in official daily page",
+      "status": "unavailable"
+    },
+    "2026-12-10": {
+      "candidateIds": 13,
+      "status": "retrieved"
+    },
+    "2026-12-11": {
+      "reason": "ValueError: No season game IDs in official daily page",
+      "status": "unavailable"
+    },
+    "2026-12-12": {
+      "candidateIds": 8,
+      "status": "retrieved"
+    },
+    "2026-12-13": {
+      "candidateIds": 6,
+      "status": "retrieved"
+    },
     "2026-12-14": {
-      "candidateIds": 12,
+      "candidateIds": 11,
       "status": "retrieved"
     },
     "2026-12-15": {
@@ -249,15 +249,15 @@
       "status": "retrieved"
     },
     "2026-12-16": {
-      "candidateIds": 14,
+      "candidateIds": 13,
       "status": "retrieved"
     },
     "2026-12-17": {
-      "candidateIds": 4,
+      "candidateIds": 3,
       "status": "retrieved"
     },
     "2026-12-18": {
-      "candidateIds": 13,
+      "candidateIds": 12,
       "status": "retrieved"
     }
   },
