@@ -79,13 +79,13 @@
       "season": "2026-27",
       "seasonAveragesOfficial": {
         "APG": 4.0,
-        "PPG": 21.2,
-        "RPG": 13.1
+        "PPG": 21.3,
+        "RPG": 13.2
       },
       "source": "https://www.nba.com/player/1626157",
       "sourceType": "NBA.com official player page",
       "teamAbbreviation": "NYK",
-      "verifiedAtUtc": "2026-12-19T05:40:01+00:00"
+      "verifiedAtUtc": "2026-12-19T12:42:14+00:00"
     },
     "1628369": {
       "games": [
@@ -165,14 +165,14 @@
       "scope": "NBA.com latest five displayed games only",
       "season": "2026-27",
       "seasonAveragesOfficial": {
-        "APG": 6.8,
-        "PPG": 27.1,
-        "RPG": 7.2
+        "APG": 7.0,
+        "PPG": 27.4,
+        "RPG": 7.1
       },
       "source": "https://www.nba.com/player/1628369",
       "sourceType": "NBA.com official player page",
       "teamAbbreviation": "BOS",
-      "verifiedAtUtc": "2026-12-19T05:40:01+00:00"
+      "verifiedAtUtc": "2026-12-19T12:42:14+00:00"
     },
     "1628384": {
       "games": [
@@ -253,13 +253,13 @@
       "season": "2026-27",
       "seasonAveragesOfficial": {
         "APG": 2.1,
-        "PPG": 16.6,
-        "RPG": 5.8
+        "PPG": 16.3,
+        "RPG": 5.6
       },
       "source": "https://www.nba.com/player/1628384",
       "sourceType": "NBA.com official player page",
       "teamAbbreviation": "NYK",
-      "verifiedAtUtc": "2026-12-19T05:40:01+00:00"
+      "verifiedAtUtc": "2026-12-19T12:42:14+00:00"
     },
     "1628404": {
       "games": [
@@ -339,14 +339,14 @@
       "scope": "NBA.com latest five displayed games only",
       "season": "2026-27",
       "seasonAveragesOfficial": {
-        "APG": 4.5,
-        "PPG": 8.2,
+        "APG": 4.7,
+        "PPG": 8.0,
         "RPG": 6.4
       },
       "source": "https://www.nba.com/player/1628404",
       "sourceType": "NBA.com official player page",
       "teamAbbreviation": "NYK",
-      "verifiedAtUtc": "2026-12-19T05:40:01+00:00"
+      "verifiedAtUtc": "2026-12-19T12:42:14+00:00"
     },
     "1628969": {
       "games": [
@@ -427,13 +427,13 @@
       "season": "2026-27",
       "seasonAveragesOfficial": {
         "APG": 2.8,
-        "PPG": 10.9,
-        "RPG": 3.6
+        "PPG": 11.1,
+        "RPG": 3.7
       },
       "source": "https://www.nba.com/player/1628969",
       "sourceType": "NBA.com official player page",
       "teamAbbreviation": "NYK",
-      "verifiedAtUtc": "2026-12-19T05:40:01+00:00"
+      "verifiedAtUtc": "2026-12-19T12:42:14+00:00"
     },
     "1628973": {
       "games": [
@@ -513,14 +513,14 @@
       "scope": "NBA.com latest five displayed games only",
       "season": "2026-27",
       "seasonAveragesOfficial": {
-        "APG": 6.1,
-        "PPG": 25.3,
+        "APG": 6.0,
+        "PPG": 25.4,
         "RPG": 2.9
       },
       "source": "https://www.nba.com/player/1628973",
       "sourceType": "NBA.com official player page",
       "teamAbbreviation": "NYK",
-      "verifiedAtUtc": "2026-12-19T05:40:01+00:00"
+      "verifiedAtUtc": "2026-12-19T12:42:14+00:00"
     }
   },
   "schema": 1,
