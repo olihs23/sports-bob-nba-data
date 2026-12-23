@@ -1,14 +1,26 @@
 {
   "allDatePagesRetrieved": true,
-  "candidateGameIds": 437,
-  "checkedAtUtc": "2026-12-22T23:30:09+00:00",
-  "completedGamesStored": 434,
+  "candidateGameIds": 452,
+  "checkedAtUtc": "2026-12-23T06:28:01+00:00",
+  "completedGamesStored": 437,
   "failedGameIds": {
-    "0022600420": "HTTPError: HTTP Error 403: Forbidden",
-    "0022600421": "HTTPError: HTTP Error 403: Forbidden",
-    "0022600422": "HTTPError: HTTP Error 403: Forbidden"
+    "0022600423": "HTTPError: HTTP Error 403: Forbidden",
+    "0022600424": "HTTPError: HTTP Error 403: Forbidden",
+    "0022600425": "HTTPError: HTTP Error 403: Forbidden",
+    "0022600426": "HTTPError: HTTP Error 403: Forbidden",
+    "0022600427": "HTTPError: HTTP Error 403: Forbidden",
+    "0022600428": "HTTPError: HTTP Error 403: Forbidden",
+    "0022600429": "HTTPError: HTTP Error 403: Forbidden",
+    "0022600430": "HTTPError: HTTP Error 403: Forbidden",
+    "0022600431": "HTTPError: HTTP Error 403: Forbidden",
+    "0022600432": "HTTPError: HTTP Error 403: Forbidden",
+    "0022600433": "HTTPError: HTTP Error 403: Forbidden",
+    "0022600434": "HTTPError: HTTP Error 403: Forbidden",
+    "0022600435": "HTTPError: HTTP Error 403: Forbidden",
+    "0022600436": "HTTPError: HTTP Error 403: Forbidden",
+    "0022600437": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "newGamesStored": 0,
+  "newGamesStored": 3,
   "notFinalGameIds": [],
   "officialDayPages": {
     "2026-10-20": {
@@ -266,15 +278,19 @@
     "2026-12-22": {
       "candidateIds": 4,
       "status": "retrieved"
+    },
+    "2026-12-23": {
+      "candidateIds": 16,
+      "status": "retrieved"
     }
   },
   "participatingPlayers": 501,
-  "playerAppearances": 9552,
+  "playerAppearances": 9613,
   "schema": 1,
   "scopeWarning": "Only final NBA 2026-27 regular-season games recovered from official dated NBA.com game pages and verified official NBA game boxscores. A source failure or incomplete page makes coverage incomplete. No calculated ratings, season stats, or ranks.",
   "searchedDates": {
-    "count": 64,
-    "end": "2026-12-22",
+    "count": 65,
+    "end": "2026-12-23",
     "start": "2026-10-20"
   },
   "season": "2026-27"
