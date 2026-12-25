@@ -1,7 +1,7 @@
 {
   "allDatePagesRetrieved": true,
   "candidateGameIds": 457,
-  "checkedAtUtc": "2026-12-24T19:10:31+00:00",
+  "checkedAtUtc": "2026-12-25T06:52:31+00:00",
   "completedGamesStored": 452,
   "failedGameIds": {
     "0022600010": "HTTPError: HTTP Error 403: Forbidden",
@@ -276,6 +276,10 @@
     "2026-12-24": {
       "candidateIds": 5,
       "status": "retrieved"
+    },
+    "2026-12-25": {
+      "candidateIds": 5,
+      "status": "retrieved"
     }
   },
   "participatingPlayers": 504,
@@ -283,8 +287,8 @@
   "schema": 1,
   "scopeWarning": "Only final NBA 2026-27 regular-season games recovered from official dated NBA.com game pages and verified official NBA game boxscores. A source failure or incomplete page makes coverage incomplete. No calculated ratings, season stats, or ranks.",
   "searchedDates": {
-    "count": 66,
-    "end": "2026-12-24",
+    "count": 67,
+    "end": "2026-12-25",
     "start": "2026-10-20"
   },
   "season": "2026-27"
