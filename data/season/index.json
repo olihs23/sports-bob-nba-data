@@ -7231,9 +7231,89 @@
       },
       "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022600437.json",
       "timeUTC": "2026-12-24T03:30:00Z"
+    },
+    {
+      "away": {
+        "score": 93,
+        "team": "SAS",
+        "teamId": "1610612759"
+      },
+      "date": "2026-12-25",
+      "gameId": "0022600010",
+      "home": {
+        "score": 91,
+        "team": "NYK",
+        "teamId": "1610612752"
+      },
+      "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022600010.json",
+      "timeUTC": "2026-12-25T17:00:00Z"
+    },
+    {
+      "away": {
+        "score": 85,
+        "team": "MIA",
+        "teamId": "1610612748"
+      },
+      "date": "2026-12-25",
+      "gameId": "0022600011",
+      "home": {
+        "score": 131,
+        "team": "BOS",
+        "teamId": "1610612738"
+      },
+      "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022600011.json",
+      "timeUTC": "2026-12-25T19:30:00Z"
+    },
+    {
+      "away": {
+        "score": 126,
+        "team": "PHI",
+        "teamId": "1610612755"
+      },
+      "date": "2026-12-25",
+      "gameId": "0022600012",
+      "home": {
+        "score": 104,
+        "team": "LAL",
+        "teamId": "1610612747"
+      },
+      "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022600012.json",
+      "timeUTC": "2026-12-25T22:00:00Z"
+    },
+    {
+      "away": {
+        "score": 114,
+        "team": "OKC",
+        "teamId": "1610612760"
+      },
+      "date": "2026-12-25",
+      "gameId": "0022600013",
+      "home": {
+        "score": 107,
+        "team": "MIN",
+        "teamId": "1610612750"
+      },
+      "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022600013.json",
+      "timeUTC": "2026-12-26T01:00:00Z"
+    },
+    {
+      "away": {
+        "score": 116,
+        "team": "DEN",
+        "teamId": "1610612743"
+      },
+      "date": "2026-12-25",
+      "gameId": "0022600014",
+      "home": {
+        "score": 108,
+        "team": "GSW",
+        "teamId": "1610612744"
+      },
+      "source": "https://nba-prod-us-east-1-mediaops-stats.s3.amazonaws.com/NBA/liveData/boxscore/boxscore_0022600014.json",
+      "timeUTC": "2026-12-26T03:30:00Z"
     }
   ],
-  "generatedAtUtc": "2026-12-25T18:56:59+00:00",
+  "generatedAtUtc": "2026-12-26T06:32:35+00:00",
   "schema": 1,
   "scope": "verified final regular season NBA boxscores",
   "season": "2026-27",
