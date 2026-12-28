@@ -31,7 +31,7 @@
     "UTA",
     "WAS"
   ],
-  "checkedAtUtc": "2026-12-28T07:17:43+00:00",
+  "checkedAtUtc": "2026-12-28T22:54:06+00:00",
   "schema": 1,
   "sources": {
     "ATL": {
@@ -106,7 +106,7 @@
     },
     "DEN": {
       "rosters": {
-        "count": 18,
+        "count": 17,
         "status": "verified"
       },
       "teams": {
@@ -116,12 +116,12 @@
     },
     "DET": {
       "rosters": {
-        "reason": "Official NBA roster table missing/unusable: 0 rows",
-        "status": "unavailable"
+        "count": 18,
+        "status": "verified"
       },
       "teams": {
-        "reason": "DET PPG ambiguous/missing: 0",
-        "status": "unavailable"
+        "count": 0,
+        "status": "verified"
       }
     },
     "GSW": {

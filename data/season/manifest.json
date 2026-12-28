@@ -1,7 +1,7 @@
 {
   "allDatePagesRetrieved": true,
   "candidateGameIds": 481,
-  "checkedAtUtc": "2026-12-28T07:18:21+00:00",
+  "checkedAtUtc": "2026-12-28T22:54:51+00:00",
   "completedGamesStored": 477,
   "failedGameIds": {
     "0022600458": "HTTPError: HTTP Error 403: Forbidden",
@@ -9,275 +9,275 @@
     "0022600460": "HTTPError: HTTP Error 403: Forbidden",
     "0022600461": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "newGamesStored": 12,
+  "newGamesStored": 0,
   "notFinalGameIds": [],
   "officialDayPages": {
     "2026-10-20": {
-      "candidateIds": 10,
+      "candidateIds": 9,
       "status": "retrieved"
     },
     "2026-10-21": {
-      "candidateIds": 18,
+      "candidateIds": 17,
       "status": "retrieved"
     },
     "2026-10-22": {
-      "candidateIds": 9,
+      "candidateIds": 8,
       "status": "retrieved"
     },
     "2026-10-23": {
-      "candidateIds": 19,
+      "candidateIds": 18,
       "status": "retrieved"
     },
     "2026-10-24": {
-      "candidateIds": 15,
+      "candidateIds": 14,
       "status": "retrieved"
     },
     "2026-10-25": {
-      "candidateIds": 14,
+      "candidateIds": 13,
       "status": "retrieved"
     },
     "2026-10-26": {
-      "candidateIds": 16,
+      "candidateIds": 15,
       "status": "retrieved"
     },
     "2026-10-27": {
-      "candidateIds": 11,
+      "candidateIds": 10,
       "status": "retrieved"
     },
     "2026-10-28": {
-      "candidateIds": 19,
+      "candidateIds": 18,
       "status": "retrieved"
     },
     "2026-10-29": {
-      "candidateIds": 10,
+      "candidateIds": 9,
       "status": "retrieved"
     },
     "2026-10-30": {
-      "candidateIds": 17,
+      "candidateIds": 16,
       "status": "retrieved"
     },
     "2026-10-31": {
-      "candidateIds": 14,
+      "candidateIds": 13,
       "status": "retrieved"
     },
     "2026-11-01": {
-      "candidateIds": 11,
+      "candidateIds": 10,
       "status": "retrieved"
     },
     "2026-11-02": {
-      "candidateIds": 22,
-      "status": "retrieved"
-    },
-    "2026-11-03": {
-      "candidateIds": 7,
-      "status": "retrieved"
-    },
-    "2026-11-04": {
       "candidateIds": 21,
       "status": "retrieved"
     },
+    "2026-11-03": {
+      "candidateIds": 6,
+      "status": "retrieved"
+    },
+    "2026-11-04": {
+      "candidateIds": 20,
+      "status": "retrieved"
+    },
     "2026-11-05": {
-      "candidateIds": 9,
+      "candidateIds": 8,
       "status": "retrieved"
     },
     "2026-11-06": {
-      "candidateIds": 16,
+      "candidateIds": 15,
       "status": "retrieved"
     },
     "2026-11-07": {
-      "candidateIds": 14,
+      "candidateIds": 13,
       "status": "retrieved"
     },
     "2026-11-08": {
-      "candidateIds": 14,
+      "candidateIds": 13,
       "status": "retrieved"
     },
     "2026-11-09": {
-      "candidateIds": 15,
+      "candidateIds": 14,
       "status": "retrieved"
     },
     "2026-11-10": {
-      "candidateIds": 13,
+      "candidateIds": 12,
       "status": "retrieved"
     },
     "2026-11-11": {
-      "candidateIds": 17,
+      "candidateIds": 16,
       "status": "retrieved"
     },
     "2026-11-12": {
-      "candidateIds": 11,
+      "candidateIds": 10,
       "status": "retrieved"
     },
     "2026-11-13": {
-      "candidateIds": 16,
+      "candidateIds": 15,
       "status": "retrieved"
     },
     "2026-11-14": {
-      "candidateIds": 12,
+      "candidateIds": 11,
       "status": "retrieved"
     },
     "2026-11-15": {
-      "candidateIds": 16,
+      "candidateIds": 15,
       "status": "retrieved"
     },
     "2026-11-16": {
-      "candidateIds": 15,
+      "candidateIds": 14,
       "status": "retrieved"
     },
     "2026-11-17": {
-      "candidateIds": 12,
+      "candidateIds": 11,
       "status": "retrieved"
     },
     "2026-11-18": {
-      "candidateIds": 19,
+      "candidateIds": 18,
       "status": "retrieved"
     },
     "2026-11-19": {
-      "candidateIds": 11,
+      "candidateIds": 10,
       "status": "retrieved"
     },
     "2026-11-20": {
-      "candidateIds": 16,
+      "candidateIds": 15,
       "status": "retrieved"
     },
     "2026-11-21": {
-      "candidateIds": 13,
+      "candidateIds": 12,
       "status": "retrieved"
     },
     "2026-11-22": {
-      "candidateIds": 14,
-      "status": "retrieved"
-    },
-    "2026-11-23": {
-      "candidateIds": 17,
-      "status": "retrieved"
-    },
-    "2026-11-24": {
-      "candidateIds": 10,
-      "status": "retrieved"
-    },
-    "2026-11-25": {
-      "candidateIds": 16,
-      "status": "retrieved"
-    },
-    "2026-11-26": {
-      "candidateIds": 7,
-      "status": "retrieved"
-    },
-    "2026-11-27": {
-      "candidateIds": 18,
-      "status": "retrieved"
-    },
-    "2026-11-28": {
-      "candidateIds": 12,
-      "status": "retrieved"
-    },
-    "2026-11-29": {
-      "candidateIds": 17,
-      "status": "retrieved"
-    },
-    "2026-11-30": {
-      "candidateIds": 14,
-      "status": "retrieved"
-    },
-    "2026-12-01": {
-      "candidateIds": 15,
-      "status": "retrieved"
-    },
-    "2026-12-02": {
-      "candidateIds": 18,
-      "status": "retrieved"
-    },
-    "2026-12-03": {
-      "candidateIds": 10,
-      "status": "retrieved"
-    },
-    "2026-12-04": {
-      "candidateIds": 9,
-      "status": "retrieved"
-    },
-    "2026-12-05": {
-      "candidateIds": 9,
-      "status": "retrieved"
-    },
-    "2026-12-06": {
-      "candidateIds": 14,
-      "status": "retrieved"
-    },
-    "2026-12-07": {
-      "candidateIds": 11,
-      "status": "retrieved"
-    },
-    "2026-12-08": {
-      "candidateIds": 9,
-      "status": "retrieved"
-    },
-    "2026-12-09": {
-      "candidateIds": 7,
-      "status": "retrieved"
-    },
-    "2026-12-10": {
-      "candidateIds": 20,
-      "status": "retrieved"
-    },
-    "2026-12-11": {
-      "candidateIds": 7,
-      "status": "retrieved"
-    },
-    "2026-12-12": {
-      "candidateIds": 15,
-      "status": "retrieved"
-    },
-    "2026-12-13": {
       "candidateIds": 13,
       "status": "retrieved"
     },
-    "2026-12-14": {
-      "candidateIds": 18,
+    "2026-11-23": {
+      "candidateIds": 16,
       "status": "retrieved"
     },
-    "2026-12-15": {
+    "2026-11-24": {
       "candidateIds": 9,
       "status": "retrieved"
     },
-    "2026-12-16": {
-      "candidateIds": 20,
+    "2026-11-25": {
+      "candidateIds": 15,
       "status": "retrieved"
     },
-    "2026-12-17": {
-      "candidateIds": 10,
+    "2026-11-26": {
+      "candidateIds": 6,
       "status": "retrieved"
     },
-    "2026-12-18": {
-      "candidateIds": 19,
+    "2026-11-27": {
+      "candidateIds": 17,
       "status": "retrieved"
     },
-    "2026-12-19": {
+    "2026-11-28": {
       "candidateIds": 11,
       "status": "retrieved"
     },
-    "2026-12-20": {
+    "2026-11-29": {
+      "candidateIds": 16,
+      "status": "retrieved"
+    },
+    "2026-11-30": {
+      "candidateIds": 13,
+      "status": "retrieved"
+    },
+    "2026-12-01": {
+      "candidateIds": 14,
+      "status": "retrieved"
+    },
+    "2026-12-02": {
       "candidateIds": 17,
       "status": "retrieved"
     },
-    "2026-12-21": {
-      "candidateIds": 17,
+    "2026-12-03": {
+      "candidateIds": 9,
       "status": "retrieved"
     },
-    "2026-12-22": {
+    "2026-12-04": {
+      "candidateIds": 8,
+      "status": "retrieved"
+    },
+    "2026-12-05": {
+      "candidateIds": 8,
+      "status": "retrieved"
+    },
+    "2026-12-06": {
+      "candidateIds": 13,
+      "status": "retrieved"
+    },
+    "2026-12-07": {
       "candidateIds": 10,
       "status": "retrieved"
     },
+    "2026-12-08": {
+      "candidateIds": 8,
+      "status": "retrieved"
+    },
+    "2026-12-09": {
+      "candidateIds": 6,
+      "status": "retrieved"
+    },
+    "2026-12-10": {
+      "candidateIds": 19,
+      "status": "retrieved"
+    },
+    "2026-12-11": {
+      "candidateIds": 6,
+      "status": "retrieved"
+    },
+    "2026-12-12": {
+      "candidateIds": 14,
+      "status": "retrieved"
+    },
+    "2026-12-13": {
+      "candidateIds": 12,
+      "status": "retrieved"
+    },
+    "2026-12-14": {
+      "candidateIds": 17,
+      "status": "retrieved"
+    },
+    "2026-12-15": {
+      "candidateIds": 8,
+      "status": "retrieved"
+    },
+    "2026-12-16": {
+      "candidateIds": 19,
+      "status": "retrieved"
+    },
+    "2026-12-17": {
+      "candidateIds": 9,
+      "status": "retrieved"
+    },
+    "2026-12-18": {
+      "candidateIds": 18,
+      "status": "retrieved"
+    },
+    "2026-12-19": {
+      "candidateIds": 10,
+      "status": "retrieved"
+    },
+    "2026-12-20": {
+      "candidateIds": 16,
+      "status": "retrieved"
+    },
+    "2026-12-21": {
+      "candidateIds": 16,
+      "status": "retrieved"
+    },
+    "2026-12-22": {
+      "candidateIds": 9,
+      "status": "retrieved"
+    },
     "2026-12-23": {
-      "candidateIds": 22,
+      "candidateIds": 21,
       "status": "retrieved"
     },
     "2026-12-24": {
-      "candidateIds": 7,
+      "candidateIds": 6,
       "status": "retrieved"
     },
     "2026-12-25": {
-      "candidateIds": 12,
+      "candidateIds": 11,
       "status": "retrieved"
     },
     "2026-12-26": {
@@ -285,11 +285,11 @@
       "status": "retrieved"
     },
     "2026-12-27": {
-      "candidateIds": 14,
+      "candidateIds": 13,
       "status": "retrieved"
     },
     "2026-12-28": {
-      "candidateIds": 10,
+      "candidateIds": 9,
       "status": "retrieved"
     }
   },
