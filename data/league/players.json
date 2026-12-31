@@ -3,6 +3,20 @@
     "1626157": {
       "games": [
         {
+          "3PA": 1,
+          "3PM": 1,
+          "AST": 8,
+          "FGA": 8,
+          "FGM": 6,
+          "FTA": 7,
+          "FTM": 7,
+          "PTS": 20,
+          "REB": 13,
+          "date": "2026-12-30",
+          "matchup": "NYK @ UTA",
+          "minutesRounded": 37
+        },
+        {
           "3PA": 3,
           "3PM": 2,
           "AST": 4,
@@ -57,20 +71,6 @@
           "date": "2026-12-21",
           "matchup": "NYK @ CLE",
           "minutesRounded": 36
-        },
-        {
-          "3PA": 3,
-          "3PM": 2,
-          "AST": 4,
-          "FGA": 10,
-          "FGM": 7,
-          "FTA": 8,
-          "FTM": 7,
-          "PTS": 23,
-          "REB": 15,
-          "date": "2026-12-18",
-          "matchup": "NYK @ WAS",
-          "minutesRounded": 33
         }
       ],
       "name": "Karl-Anthony Towns",
@@ -78,17 +78,31 @@
       "scope": "NBA.com latest five displayed games only",
       "season": "2026-27",
       "seasonAveragesOfficial": {
-        "APG": 4.0,
+        "APG": 4.1,
         "PPG": 21.2,
         "RPG": 13.4
       },
       "source": "https://www.nba.com/player/1626157",
       "sourceType": "NBA.com official player page",
       "teamAbbreviation": "NYK",
-      "verifiedAtUtc": "2026-12-30T19:52:05+00:00"
+      "verifiedAtUtc": "2026-12-31T07:09:39+00:00"
     },
     "1628369": {
       "games": [
+        {
+          "3PA": 8,
+          "3PM": 2,
+          "AST": 10,
+          "FGA": 14,
+          "FGM": 6,
+          "FTA": 13,
+          "FTM": 10,
+          "PTS": 24,
+          "REB": 6,
+          "date": "2026-12-30",
+          "matchup": "BOS @ CHI",
+          "minutesRounded": 35
+        },
         {
           "3PA": 8,
           "3PM": 2,
@@ -144,20 +158,6 @@
           "date": "2026-12-20",
           "matchup": "BOS vs. DET",
           "minutesRounded": 36
-        },
-        {
-          "3PA": 11,
-          "3PM": 7,
-          "AST": 11,
-          "FGA": 21,
-          "FGM": 11,
-          "FTA": 6,
-          "FTM": 6,
-          "PTS": 35,
-          "REB": 6,
-          "date": "2026-12-18",
-          "matchup": "BOS vs. UTA",
-          "minutesRounded": 30
         }
       ],
       "name": "Jayson Tatum",
@@ -165,17 +165,31 @@
       "scope": "NBA.com latest five displayed games only",
       "season": "2026-27",
       "seasonAveragesOfficial": {
-        "APG": 6.9,
-        "PPG": 27.6,
+        "APG": 7.0,
+        "PPG": 27.4,
         "RPG": 6.9
       },
       "source": "https://www.nba.com/player/1628369",
       "sourceType": "NBA.com official player page",
       "teamAbbreviation": "BOS",
-      "verifiedAtUtc": "2026-12-30T19:52:05+00:00"
+      "verifiedAtUtc": "2026-12-31T07:09:39+00:00"
     },
     "1628384": {
       "games": [
+        {
+          "3PA": 8,
+          "3PM": 3,
+          "AST": 2,
+          "FGA": 17,
+          "FGM": 10,
+          "FTA": 2,
+          "FTM": 2,
+          "PTS": 25,
+          "REB": 8,
+          "date": "2026-12-30",
+          "matchup": "NYK @ UTA",
+          "minutesRounded": 40
+        },
         {
           "3PA": 5,
           "3PM": 2,
@@ -231,20 +245,6 @@
           "date": "2026-12-21",
           "matchup": "NYK @ CLE",
           "minutesRounded": 34
-        },
-        {
-          "3PA": 3,
-          "3PM": 1,
-          "AST": 2,
-          "FGA": 9,
-          "FGM": 3,
-          "FTA": 4,
-          "FTM": 3,
-          "PTS": 10,
-          "REB": 2,
-          "date": "2026-12-18",
-          "matchup": "NYK @ WAS",
-          "minutesRounded": 33
         }
       ],
       "name": "OG Anunoby",
@@ -253,16 +253,30 @@
       "season": "2026-27",
       "seasonAveragesOfficial": {
         "APG": 2.2,
-        "PPG": 15.7,
-        "RPG": 5.4
+        "PPG": 16.0,
+        "RPG": 5.5
       },
       "source": "https://www.nba.com/player/1628384",
       "sourceType": "NBA.com official player page",
       "teamAbbreviation": "NYK",
-      "verifiedAtUtc": "2026-12-30T19:52:05+00:00"
+      "verifiedAtUtc": "2026-12-31T07:09:39+00:00"
     },
     "1628404": {
       "games": [
+        {
+          "3PA": 6,
+          "3PM": 3,
+          "AST": 6,
+          "FGA": 10,
+          "FGM": 5,
+          "FTA": 2,
+          "FTM": 2,
+          "PTS": 15,
+          "REB": 7,
+          "date": "2026-12-30",
+          "matchup": "NYK @ UTA",
+          "minutesRounded": 35
+        },
         {
           "3PA": 2,
           "3PM": 1,
@@ -318,20 +332,6 @@
           "date": "2026-12-21",
           "matchup": "NYK @ CLE",
           "minutesRounded": 35
-        },
-        {
-          "3PA": 4,
-          "3PM": 1,
-          "AST": 8,
-          "FGA": 5,
-          "FGM": 2,
-          "FTA": 0,
-          "FTM": 0,
-          "PTS": 5,
-          "REB": 7,
-          "date": "2026-12-18",
-          "matchup": "NYK @ WAS",
-          "minutesRounded": 32
         }
       ],
       "name": "Josh Hart",
@@ -340,16 +340,30 @@
       "season": "2026-27",
       "seasonAveragesOfficial": {
         "APG": 4.8,
-        "PPG": 8.3,
+        "PPG": 8.6,
         "RPG": 6.8
       },
       "source": "https://www.nba.com/player/1628404",
       "sourceType": "NBA.com official player page",
       "teamAbbreviation": "NYK",
-      "verifiedAtUtc": "2026-12-30T19:52:05+00:00"
+      "verifiedAtUtc": "2026-12-31T07:09:39+00:00"
     },
     "1628969": {
       "games": [
+        {
+          "3PA": 6,
+          "3PM": 2,
+          "AST": 0,
+          "FGA": 10,
+          "FGM": 5,
+          "FTA": 3,
+          "FTM": 2,
+          "PTS": 14,
+          "REB": 1,
+          "date": "2026-12-30",
+          "matchup": "NYK @ UTA",
+          "minutesRounded": 33
+        },
         {
           "3PA": 13,
           "3PM": 3,
@@ -405,20 +419,6 @@
           "date": "2026-12-21",
           "matchup": "NYK @ CLE",
           "minutesRounded": 36
-        },
-        {
-          "3PA": 10,
-          "3PM": 4,
-          "AST": 4,
-          "FGA": 15,
-          "FGM": 7,
-          "FTA": 0,
-          "FTM": 0,
-          "PTS": 18,
-          "REB": 5,
-          "date": "2026-12-18",
-          "matchup": "NYK @ WAS",
-          "minutesRounded": 35
         }
       ],
       "name": "Mikal Bridges",
@@ -426,17 +426,31 @@
       "scope": "NBA.com latest five displayed games only",
       "season": "2026-27",
       "seasonAveragesOfficial": {
-        "APG": 3.0,
+        "APG": 2.9,
         "PPG": 11.9,
-        "RPG": 3.6
+        "RPG": 3.5
       },
       "source": "https://www.nba.com/player/1628969",
       "sourceType": "NBA.com official player page",
       "teamAbbreviation": "NYK",
-      "verifiedAtUtc": "2026-12-30T19:52:05+00:00"
+      "verifiedAtUtc": "2026-12-31T07:09:39+00:00"
     },
     "1628973": {
       "games": [
+        {
+          "3PA": 7,
+          "3PM": 1,
+          "AST": 6,
+          "FGA": 24,
+          "FGM": 8,
+          "FTA": 10,
+          "FTM": 6,
+          "PTS": 23,
+          "REB": 4,
+          "date": "2026-12-30",
+          "matchup": "NYK @ UTA",
+          "minutesRounded": 39
+        },
         {
           "3PA": 5,
           "3PM": 1,
@@ -492,20 +506,6 @@
           "date": "2026-12-18",
           "matchup": "NYK @ WAS",
           "minutesRounded": 37
-        },
-        {
-          "3PA": 4,
-          "3PM": 1,
-          "AST": 12,
-          "FGA": 16,
-          "FGM": 8,
-          "FTA": 9,
-          "FTM": 8,
-          "PTS": 25,
-          "REB": 1,
-          "date": "2026-12-16",
-          "matchup": "NYK @ NOP",
-          "minutesRounded": 39
         }
       ],
       "name": "Jalen Brunson",
@@ -520,7 +520,7 @@
       "source": "https://www.nba.com/player/1628973",
       "sourceType": "NBA.com official player page",
       "teamAbbreviation": "NYK",
-      "verifiedAtUtc": "2026-12-30T19:52:05+00:00"
+      "verifiedAtUtc": "2026-12-31T07:09:39+00:00"
     }
   },
   "schema": 1,
