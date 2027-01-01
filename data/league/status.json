@@ -31,7 +31,7 @@
     "UTA",
     "WAS"
   ],
-  "checkedAtUtc": "2026-12-31T20:08:05+00:00",
+  "checkedAtUtc": "2027-01-01T07:31:19+00:00",
   "schema": 1,
   "sources": {
     "ATL": {
@@ -126,7 +126,7 @@
     },
     "GSW": {
       "rosters": {
-        "count": 18,
+        "count": 16,
         "status": "verified"
       },
       "teams": {
@@ -326,7 +326,7 @@
     },
     "WAS": {
       "rosters": {
-        "count": 18,
+        "count": 20,
         "status": "verified"
       },
       "teams": {

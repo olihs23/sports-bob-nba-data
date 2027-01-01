@@ -1,22 +1,18 @@
 {
   "allDatePagesRetrieved": true,
-  "candidateGameIds": 505,
-  "checkedAtUtc": "2026-12-31T20:08:57+00:00",
-  "completedGamesStored": 496,
+  "candidateGameIds": 511,
+  "checkedAtUtc": "2027-01-01T07:32:03+00:00",
+  "completedGamesStored": 505,
   "failedGameIds": {
-    "0022600481": "HTTPError: HTTP Error 403: Forbidden",
-    "0022600482": "HTTPError: HTTP Error 403: Forbidden",
-    "0022600483": "HTTPError: HTTP Error 403: Forbidden",
-    "0022600484": "HTTPError: HTTP Error 403: Forbidden",
-    "0022600485": "HTTPError: HTTP Error 403: Forbidden"
+    "0022600486": "HTTPError: HTTP Error 403: Forbidden",
+    "0022600487": "HTTPError: HTTP Error 403: Forbidden",
+    "0022600488": "HTTPError: HTTP Error 403: Forbidden",
+    "0022600489": "HTTPError: HTTP Error 403: Forbidden",
+    "0022600490": "HTTPError: HTTP Error 403: Forbidden",
+    "0022600491": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "newGamesStored": 0,
-  "notFinalGameIds": [
-    "0022600477",
-    "0022600478",
-    "0022600479",
-    "0022600480"
-  ],
+  "newGamesStored": 9,
+  "notFinalGameIds": [],
   "officialDayPages": {
     "2026-10-20": {
       "candidateIds": 5,
@@ -291,11 +287,11 @@
       "status": "retrieved"
     },
     "2026-12-27": {
-      "candidateIds": 13,
+      "candidateIds": 14,
       "status": "retrieved"
     },
     "2026-12-28": {
-      "candidateIds": 5,
+      "candidateIds": 6,
       "status": "retrieved"
     },
     "2026-12-29": {
@@ -307,17 +303,21 @@
       "status": "retrieved"
     },
     "2026-12-31": {
-      "candidateIds": 11,
+      "candidateIds": 9,
+      "status": "retrieved"
+    },
+    "2027-01-01": {
+      "candidateIds": 8,
       "status": "retrieved"
     }
   },
-  "participatingPlayers": 506,
-  "playerAppearances": 10930,
+  "participatingPlayers": 507,
+  "playerAppearances": 11132,
   "schema": 1,
   "scopeWarning": "Only final NBA 2026-27 regular-season games recovered from official dated NBA.com game pages and verified official NBA game boxscores. A source failure or incomplete page makes coverage incomplete. No calculated ratings, season stats, or ranks.",
   "searchedDates": {
-    "count": 73,
-    "end": "2026-12-31",
+    "count": 74,
+    "end": "2027-01-01",
     "start": "2026-10-20"
   },
   "season": "2026-27"
